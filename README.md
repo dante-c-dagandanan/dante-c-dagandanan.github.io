@@ -1,5 +1,5 @@
 # Dante C. Dagandanan
 
-Personal portfolio website: food and agricultural engineer building low-cost instruments that check food quality, plus tools built with AI.
+Personal portfolio website: food engineer working with spectroscopy, machine learning and IoT. Research projects, tools built with AI, and twelve playable science games.
 
 Live site: https://dante-c-dagandanan.github.io/

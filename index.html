@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dante Dagandanan</title>
+<meta name="claude:search" content="A dark, animated personal portfolio website for a food and agricultural engineer. Project icons orbit a portrait photo ringed with spectrum colors, and cards with moving line drawings show each research project, tools built with AI, experience, skills and contact details. Also called an online CV, developer-style portfolio or research portfolio.">
+<meta name="description" content="Dante C. Dagandanan, food and agricultural engineer. Portable instruments for food quality, research projects and tools built with AI.">
+<link rel="canonical" href="https://jandid.github.io/Dante-Dagandanan/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d110f'/%3E%3Crect x='7' y='14' width='3' height='11' rx='1.5' fill='%238b5cf6'/%3E%3Crect x='11.5' y='10' width='3' height='15' rx='1.5' fill='%233b82f6'/%3E%3Crect x='16' y='7' width='3' height='18' rx='1.5' fill='%2322c55e'/%3E%3Crect x='20.5' y='11' width='3' height='14' rx='1.5' fill='%23eab308'/%3E%3Crect x='25' y='15' width='3' height='10' rx='1.5' fill='%23ef4444'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dante C. Dagandanan, food and agricultural engineer">
+<meta property="og:description" content="Low-cost instruments that check food quality, research projects and tools built with AI.">
+<meta property="og:url" content="https://jandid.github.io/Dante-Dagandanan/">
+<meta property="og:image" content="https://jandid.github.io/Dante-Dagandanan/img/dante.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="me" href="https://www.linkedin.com/in/dante-dagandanan">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap">
+<style>
+/* VOICE occasion: a sleek night-mode portfolio for a creative food engineer, lively but professional
+   IDEA a food lab at night: light passing through oil and splitting into a spectrum, with his projects in orbit
+   PICTURE an animated orbit of project icons around a glowing oil vial whose light fans into colored rays
+   COLOUR near-black green ground, avocado-lime accent, oil gold, the full light spectrum for special lines
+   TYPE Sora 800 display + DM Sans text
+   LAYOUT laptop: name, intro and counters left, orbit right; phone: name, orbit, intro, counters */
+:root{color-scheme:dark;--bg:#0d110f;--s1:#141a16;--s2:#1a221d;--line:#26302a;--ink:#eef3ea;--txt:#c7d0c3;--mute:#9aa596;--acc:#a6d75b;--gold:#e9c75a;--tom:#ff6b4a;--spec:linear-gradient(90deg,#8b5cf6,#3b82f6,#22c55e,#eab308,#f97316,#ef4444);--g:max(5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.65 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Sora,"DM Sans",system-ui,sans-serif;color:var(--ink);letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,48px);font-weight:700}
+h3{font-size:21px;font-weight:600}
+a{color:inherit}
+.band{padding-block:clamp(64px,8vw,120px);padding-left:max(var(--g),env(safe-area-inset-left,0px));padding-right:max(var(--g),env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.an.off,.an.off *{animation-play-state:paused!important}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.prog{position:fixed;left:0;right:0;top:0;height:3px;background:var(--spec);transform-origin:left;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+@supports (animation-timeline:scroll()){.prog{animation:prog linear both;animation-timeline:scroll(root)}}
+@keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.nav{position:sticky;top:0;z-index:20;background:rgba(13,17,15,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(38,48,42,.85);padding:10px var(--g)}
+.nav .wrap{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font:700 16px/1.2 Sora,system-ui,sans-serif;letter-spacing:-.01em;min-height:44px}
+.logo{width:36px;height:36px;border-radius:10px;background:var(--s2);border:1px solid var(--line);display:flex;align-items:flex-end;justify-content:center;gap:3px;padding:8px 7px;flex:none}
+.logo i{width:3px;height:100%;border-radius:2px;transform-origin:bottom;animation:eq 1.2s ease-in-out infinite alternate}
+.logo i:nth-child(1){background:#8b5cf6;animation-delay:-.2s}.logo i:nth-child(2){background:#3b82f6;animation-delay:-.7s}.logo i:nth-child(3){background:#22c55e;animation-delay:-.4s}.logo i:nth-child(4){background:#eab308;animation-delay:-.9s}.logo i:nth-child(5){background:#ef4444;animation-delay:-.1s}
+@keyframes eq{from{transform:scaleY(.3)}to{transform:scaleY(1)}}
+.links{display:flex;align-items:center;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;color:var(--txt);padding:0 12px;min-height:44px;display:flex;align-items:center;border-radius:10px;font-weight:500}
+.links a:hover{color:var(--ink);background:var(--s1)}
+.links .btn{min-height:40px;margin-left:10px;padding:0 16px;color:#0d110f}
+.links .m{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;font:600 16px/1 "DM Sans",system-ui,sans-serif;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--s1);cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:#3a473e;background:var(--s2)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#0d110f}
+.btn.pri:hover{background:#b9e46e}
+.btn svg{width:18px;height:18px;transition:transform .2s}
+.btn:hover svg{transform:translateX(3px)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;line-height:1;padding:7px 11px;border-radius:999px;color:var(--acc);background:rgba(166,215,91,.1);border:1px solid rgba(166,215,91,.25);white-space:nowrap}
+.card{position:relative;overflow:hidden;background:var(--s1);border:1px solid var(--line);border-radius:22px;transition:border-color .3s,transform .25s ease-out}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(420px circle at var(--mx,50%) var(--my,-30%),rgba(166,215,91,.09),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{border-color:#3b4a40}.card:hover::after{opacity:1}
+.rise{display:grid}
+@supports (animation-timeline:view()){.rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}}
+@keyframes rise{from{transform:translateY(56px) scale(.97)}}
+.rule{display:block;width:96px;height:4px;border-radius:2px;background:var(--spec);margin-top:18px;transform-origin:left}
+@supports (animation-timeline:view()){.rule{animation:grow linear both;animation-timeline:view();animation-range:entry 30% cover 45%}}
+@keyframes grow{from{transform:scaleX(0)}}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.head p{max-width:54ch}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.nav{position:relative}.links{margin-left:-10px;width:calc(100% + 10px)}.links a{padding:0 9px;font-size:15px}.links .btn{display:none}.links .m{display:flex}}
+</style>
+<div class="prog" aria-hidden="true"></div>
+<nav class="nav" aria-label="Main"><div class="wrap">
+<a class="mark" href="#top"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Dante C. Dagandanan</a>
+<div class="links"><a href="#work">Work</a><a href="#ai">AI</a><a href="#path">Experience</a><a href="#skills">Skills</a><a class="m" href="#contact">Contact</a><a class="btn pri" href="#contact">Get in touch</a></div>
+</div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;padding-top:clamp(36px,5.5vw,84px)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(166,215,91,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(166,215,91,.06) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 65% 40%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 65% 40%,#000 25%,transparent 75%);pointer-events:none}
+.blob{position:absolute;border-radius:50%;pointer-events:none;width:640px;height:640px;left:42%;top:-200px;background:radial-gradient(circle,rgba(166,215,91,.15),transparent 65%);animation:drift 14s ease-in-out infinite alternate}
+.blob.b2{width:520px;height:520px;left:-200px;top:300px;background:radial-gradient(circle,rgba(233,199,90,.1),transparent 65%);animation-duration:19s}
+@keyframes drift{to{transform:translate(-70px,60px) scale(1.1)}}
+.spot{position:absolute;left:0;top:0;width:560px;height:560px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(166,215,91,.08),transparent 60%);transform:translate(var(--sx,-2000px),var(--sy,-2000px))}
+.hg{position:relative;display:grid;gap:26px 56px;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-areas:"t v" "i v" "s v";align-items:center}
+.ht{grid-area:t;align-self:end}.hi{grid-area:i}.hs{grid-area:s;align-self:start}.hv{grid-area:v}
+.pill{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--ink);padding:8px 14px;border-radius:999px;background:var(--s1);border:1px solid var(--line);margin-bottom:24px}
+.dot{width:9px;height:9px;border-radius:50%;background:#4ade80;animation:ping 2s ease-out infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(74,222,128,.55)}70%,100%{box-shadow:0 0 0 10px rgba(74,222,128,0)}}
+.ht h1{font-size:clamp(40px,6vw,78px);font-weight:800;line-height:1.02;letter-spacing:-.045em}
+.w{display:inline-block;white-space:nowrap;animation:up .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--n)*110ms)}
+@keyframes up{from{transform:translateY(.5em);opacity:0}}
+.role{margin-top:20px;font-size:clamp(19px,1.8vw,22px);line-height:1.45;color:#dfe7da;font-weight:500;max-width:32ch}
+.hi p{max-width:52ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:4px 0 0;padding:0;list-style:none}
+.hs li{background:rgba(20,26,22,.75);border:1px solid var(--line);border-radius:16px;padding:16px}
+.hs b{display:block;font:800 clamp(28px,3vw,38px)/1 Sora,system-ui,sans-serif;color:var(--ink);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.hs span{display:block;margin-top:8px;font-size:14px;line-height:1.35;color:var(--mute)}
+.hv{position:relative;width:100%;max-width:580px;justify-self:center}
+.hv svg{display:block;width:100%;height:auto;overflow:visible}
+.orbit{fill:none;stroke:rgba(238,243,234,.13);stroke-width:1.5;stroke-dasharray:3 9}
+.ring1{transform-box:fill-box;transform-origin:center;animation:spin 9s linear infinite}
+.ring2{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite reverse}
+.rays path{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:6 10;animation:flow 1s linear infinite}
+.flow{animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-16}}
+.tip,.halo{transform-box:fill-box;transform-origin:center;animation:tip 1.6s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes tip{50%{transform:scale(1.8);opacity:.45}}
+.lvl{transform-box:fill-box;transform-origin:50% 100%;animation:lvl 3s ease-in-out infinite alternate}
+@keyframes lvl{from{transform:scaleY(.9)}}
+.drop2{animation:drop2 1.8s cubic-bezier(.55,0,1,.45) infinite}
+@keyframes drop2{0%{transform:translateY(0);opacity:0}15%{opacity:1}85%{transform:translateY(66px);opacity:1}100%{transform:translateY(70px);opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:900px){.hg{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "v" "i" "s"}.hv{max-width:470px}}
+@media(max-width:400px){.hs{gap:8px}.hs li{padding:12px}.hs span{font-size:13px}}
+</style>
+<header class="hero band an" id="top">
+<div class="blob" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div><div class="spot" id="spot" aria-hidden="true"></div>
+<div class="wrap hg">
+<div class="ht">
+<p class="pill"><span class="dot" aria-hidden="true"></span>Open to new roles</p>
+<h1 aria-label="Dante C. Dagandanan"><span class="w" style="--n:0" aria-hidden="true">Dante C.</span> <span class="w" style="--n:1" aria-hidden="true">Dagandanan</span></h1>
+<p class="role">Food and agricultural engineer. I build low-cost instruments that check food quality, and I build software with AI.</p>
+</div>
+<div class="hi">
+<p>I’m from the Philippines and finishing my M.Sc. at the Asian Institute of Technology in Thailand. For more than five years I have worked where food, instruments and data meet: measuring fruit in the field, testing food in the lab, and writing the software that turns sensor readings into results.</p>
+<div class="cta"><a class="btn pri" href="#work">See my work<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<ul class="hs">
+<li><b data-n="5" data-s="+">5+</b><span>years of hands-on research</span></li>
+<li><b data-n="3">3</b><span>portable oil checkers built</span></li>
+<li><b data-n="18">18</b><span>light channels in every reading</span></li>
+</ul>
+<div class="hv">
+<svg id="orb" viewBox="0 0 560 560" role="img" aria-label="Photo of Dante C. Dagandanan inside a turning ring of spectrum colors, with icons for his projects (avocado oil checker, jackfruit scanning, food 3D printing, vertical farming, smart glasses app and a biosensor) orbiting around him.">
+<defs>
+<radialGradient id="hgl"><stop offset="0" stop-color="#a6d75b" stop-opacity=".2"/><stop offset=".6" stop-color="#a6d75b" stop-opacity=".05"/><stop offset="1" stop-color="#a6d75b" stop-opacity="0"/></radialGradient>
+<linearGradient id="og" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0dc72"/><stop offset="1" stop-color="#7f8f22"/></linearGradient>
+<linearGradient id="bm" x1="0" x2="1"><stop offset="0" stop-color="#fff8dc" stop-opacity=".15"/><stop offset="1" stop-color="#fff8dc"/></linearGradient>
+<path id="o1" d="M535 280A255 165 0 1 0 25 280A255 165 0 1 0 535 280"/>
+<path id="o2" d="M505 280A225 190 0 1 0 55 280A225 190 0 1 0 505 280"/>
+<path id="o3" d="M485 280A205 178 0 1 0 75 280A205 178 0 1 0 485 280"/>
+<clipPath id="pcl"><circle cx="280" cy="280" r="120"/></clipPath>
+<linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset=".25" stop-color="#3b82f6"/><stop offset=".45" stop-color="#22c55e"/><stop offset=".65" stop-color="#eab308"/><stop offset=".85" stop-color="#f97316"/><stop offset="1" stop-color="#ef4444"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".5"><stop offset=".6" stop-color="#0d110f" stop-opacity="0"/><stop offset="1" stop-color="#0d110f" stop-opacity=".6"/></radialGradient>
+</defs>
+<circle cx="280" cy="280" r="250" fill="url(#hgl)"/>
+
+<g transform="rotate(-16 280 280)"><use class="orbit" href="#o1"/></g>
+<g transform="rotate(28 280 280)"><use class="orbit" href="#o2"/></g>
+<g transform="rotate(-62 280 280)"><use class="orbit" href="#o3"/></g>
+<g class="ring1"><circle cx="280" cy="280" r="131" fill="none" stroke="url(#rg)" stroke-width="3"/></g>
+<g class="ring2"><circle cx="280" cy="280" r="147" fill="none" stroke="#4a5a4e" stroke-width="2" stroke-dasharray="1 9" stroke-linecap="round"/></g>
+<circle cx="280" cy="280" r="120" fill="#141a16"/>
+<image href="img/dante.jpg" x="160" y="160" width="240" height="240" clip-path="url(#pcl)" preserveAspectRatio="xMidYMid slice"/>
+<circle cx="280" cy="280" r="120" fill="url(#vig)"/>
+<circle cx="280" cy="280" r="120" fill="none" stroke="#eef3ea" stroke-opacity=".18" stroke-width="1.5"/>
+<g transform="rotate(-16 280 280)">
+<g><animateMotion dur="28s" repeatCount="indefinite" begin="0s"><mpath href="#o1"/></animateMotion><g transform="rotate(16)"><g><animateTransform attributeName="transform" type="scale" values="1;.66;1;1.18;1" keyTimes="0;.25;.5;.75;1" dur="28s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1;1;1" keyTimes="0;.25;.5;.75;1" dur="28s" begin="0s" repeatCount="indefinite"/><title>Avocado oil checker</title><circle r="27" fill="#121915" stroke="#a6d75b" stroke-opacity=".55" stroke-width="1.5"/><path d="M0-14C5-14 7-8 7-4C10-1 12 3 12 6C12 12 6 15 0 15S-12 12-12 6C-12 3-10-1-7-4C-7-8-5-14 0-14Z" fill="none" stroke="#a6d75b" stroke-width="2"/><circle cy="6" r="4.5" fill="#e9c75a"/></g></g></g>
+<g><animateMotion dur="28s" repeatCount="indefinite" begin="-14s"><mpath href="#o1"/></animateMotion><g transform="rotate(16)"><g><animateTransform attributeName="transform" type="scale" values="1;.66;1;1.18;1" keyTimes="0;.25;.5;.75;1" dur="28s" begin="-14s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1;1;1" keyTimes="0;.25;.5;.75;1" dur="28s" begin="-14s" repeatCount="indefinite"/><title>Smart glasses app</title><circle r="27" fill="#121915" stroke="#a6d75b" stroke-opacity=".55" stroke-width="1.5"/><circle cx="-8" r="6.5" fill="none" stroke="#dfe7da" stroke-width="2"/><circle cx="8" r="6.5" fill="none" stroke="#dfe7da" stroke-width="2"/><path d="M-1.5 0h3M-14.5-1l-3-3M14.5-1l3-3" stroke="#dfe7da" stroke-width="2" stroke-linecap="round"/><path d="M4-1h7M4 2h5" stroke="#7fe67a" stroke-width="1.6" stroke-linecap="round"/></g></g></g>
+</g>
+<g transform="rotate(28 280 280)">
+<g><animateMotion dur="32s" repeatCount="indefinite" begin="-13.33s"><mpath href="#o2"/></animateMotion><g transform="rotate(-28)"><g><animateTransform attributeName="transform" type="scale" values="1;.66;1;1.18;1" keyTimes="0;.25;.5;.75;1" dur="32s" begin="-13.33s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1;1;1" keyTimes="0;.25;.5;.75;1" dur="32s" begin="-13.33s" repeatCount="indefinite"/><title>Jackfruit scanning</title><circle r="27" fill="#121915" stroke="#a6d75b" stroke-opacity=".55" stroke-width="1.5"/><ellipse rx="10" ry="13" fill="none" stroke="#c8d96a" stroke-width="2"/><path d="M-5-5l2-3 2 3M1 0l2-3 2 3M-5 5l2-3 2 3M1 8l2-3 2 3" fill="none" stroke="#c8d96a" stroke-width="1.4"/><path d="M0-13c0-4 2-6 4-7" fill="none" stroke="#c8d96a" stroke-width="2" stroke-linecap="round"/></g></g></g>
+<g><animateMotion dur="32s" repeatCount="indefinite" begin="-29.33s"><mpath href="#o2"/></animateMotion><g transform="rotate(-28)"><g><animateTransform attributeName="transform" type="scale" values="1;.66;1;1.18;1" keyTimes="0;.25;.5;.75;1" dur="32s" begin="-29.33s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1;1;1" keyTimes="0;.25;.5;.75;1" dur="32s" begin="-29.33s" repeatCount="indefinite"/><title>Vertical farming</title><circle r="27" fill="#121915" stroke="#a6d75b" stroke-opacity=".55" stroke-width="1.5"/><path d="M-13 9c0-11 6-17 13-17s13 6 13 17z" fill="none" stroke="#a6d75b" stroke-width="2" stroke-linejoin="round"/><path d="M-5 9c0-6 2-10 5-13M5 9c0-6-2-10-5-13" fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round"/></g></g></g>
+</g>
+<g transform="rotate(-62 280 280)">
+<g><animateMotion dur="24s" repeatCount="indefinite" begin="0s"><mpath href="#o3"/></animateMotion><g transform="rotate(62)"><g><animateTransform attributeName="transform" type="scale" values="1;.66;1;1.18;1" keyTimes="0;.25;.5;.75;1" dur="24s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1;1;1" keyTimes="0;.25;.5;.75;1" dur="24s" begin="0s" repeatCount="indefinite"/><title>Food 3D printing</title><circle r="27" fill="#121915" stroke="#a6d75b" stroke-opacity=".55" stroke-width="1.5"/><path d="M-8-14h16v9h-16z" fill="none" stroke="#dfe7da" stroke-width="2"/><path d="M-4-5h8l-2.5 6h-3z" fill="none" stroke="#dfe7da" stroke-width="2" stroke-linejoin="round"/><path d="M-10 6h20M-8 10h16M-6 14h12" stroke="#e9c75a" stroke-width="2.4" stroke-linecap="round"/></g></g></g>
+<g><animateMotion dur="24s" repeatCount="indefinite" begin="-12s"><mpath href="#o3"/></animateMotion><g transform="rotate(62)"><g><animateTransform attributeName="transform" type="scale" values="1;.66;1;1.18;1" keyTimes="0;.25;.5;.75;1" dur="24s" begin="-12s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1;1;1" keyTimes="0;.25;.5;.75;1" dur="24s" begin="-12s" repeatCount="indefinite"/><title>Cortisol biosensor</title><circle r="27" fill="#121915" stroke="#a6d75b" stroke-opacity=".55" stroke-width="1.5"/><path d="M0-14C5-7 7-3 7 1A7 7 0 0 1-7 1C-7-3-5-7 0-14Z" fill="none" stroke="#60a5fa" stroke-width="2"/><path d="M-11 13h5l2-4 3 7 2-3h10" fill="none" stroke="#ff6b4a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>
+</g>
+</svg>
+</div>
+</div>
+</header>
+
+<style>
+.mq{display:flex;align-items:center;gap:20px;padding:18px 0;background:var(--s1);border-block:1px solid var(--line);overflow:hidden}
+.mq .lbl{flex:none;padding-left:var(--g);font-size:14px;font-weight:600;color:var(--mute)}
+.mqv{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mqt{display:flex;width:max-content;animation:mq 40s linear infinite}
+.mqt span{display:flex;align-items:center;gap:26px;padding-right:26px;font:600 clamp(17px,1.8vw,22px)/1.2 Sora,system-ui,sans-serif;color:#dfe7da;white-space:nowrap;letter-spacing:-.01em}
+.mqt span::after{content:"";width:8px;height:8px;border-radius:2px;background:var(--acc);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-33.333%)}}
+.mq:hover .mqt{animation-play-state:paused}
+@media(max-width:600px){.mq{flex-direction:column;align-items:stretch;gap:10px}}
+</style>
+<section class="mq an" aria-label="Institutions I have worked and researched with">
+<span class="lbl">Research with</span>
+<div class="mqv"><div class="mqt">
+<span>Asian Institute of Technology</span><span>NSTDA – MTEC Thailand</span><span>Visayas State University</span><span>Tottori University</span><span>Universiti Putra Malaysia</span>
+<span aria-hidden="true">Asian Institute of Technology</span><span aria-hidden="true">NSTDA – MTEC Thailand</span><span aria-hidden="true">Visayas State University</span><span aria-hidden="true">Tottori University</span><span aria-hidden="true">Universiti Putra Malaysia</span>
+<span aria-hidden="true">Asian Institute of Technology</span><span aria-hidden="true">NSTDA – MTEC Thailand</span><span aria-hidden="true">Visayas State University</span><span aria-hidden="true">Tottori University</span><span aria-hidden="true">Universiti Putra Malaysia</span>
+</div></div>
+</section>
+
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);margin-bottom:24px}
+.art{position:relative;display:grid;place-items:center;overflow:hidden;background-color:#0a0e0c;background-image:linear-gradient(rgba(166,215,91,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(166,215,91,.05) 1px,transparent 1px);background-size:28px 28px}
+.art::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 50% 45%,rgba(166,215,91,.1),transparent 70%)}
+.art svg{position:relative;display:block;width:100%;height:auto}
+.feat .art{border-right:1px solid var(--line);min-height:340px;padding:12px}
+.ftx{padding:clamp(22px,3vw,40px)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-size:14px;color:var(--mute)}
+.feat h3{margin-top:14px;font-size:clamp(24px,2.5vw,32px);font-weight:700}
+.ftx p{margin-top:12px}
+.ftx .lab{margin-top:20px;color:var(--ink);font-weight:600}
+.ftx ul{list-style:none;margin:10px 0 0;padding:0}
+.ftx li{position:relative;padding-left:26px;margin:9px 0}
+.ftx li::before{content:"";position:absolute;left:2px;top:.6em;width:9px;height:9px;border-radius:2px;background:var(--acc);transform:rotate(45deg)}
+.ftx .out{margin-top:20px;padding:14px 16px;border-radius:14px;background:var(--s2);border:1px solid var(--line);font-size:15px}
+.ftx .out b{color:var(--ink)}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.pc .art{aspect-ratio:16/9;border-bottom:1px solid var(--line)}
+.pc .pb2{padding:22px 24px 26px}
+.pc h3{margin-top:12px}
+.pc .d{margin-top:8px}
+.ln{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.gw{fill:none;stroke-width:10;stroke-linecap:round;opacity:.12}
+.L{stroke:#a6d75b}.W{stroke:#dfe7da}.D{stroke:#55625a}.G{stroke:#e9c75a}.T{stroke:#ff6b4a}.B{stroke:#60a5fa}
+.scr{fill:#07100a;stroke:#a6d75b;stroke-width:2.5}
+.hold{fill:#0a0e0c;stroke:#dfe7da;stroke-width:2.5}
+.draw{animation:draw 4.5s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:1}45%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+.pulse{animation:pulse 1.8s linear infinite}
+@keyframes pulse{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.ld{transform-box:fill-box;transform-origin:center;animation:ld 2.6s ease-out infinite;animation-delay:var(--d,0s)}
+@keyframes ld{0%{transform:translate(0,0) scale(.3);opacity:0}20%{opacity:1}100%{transform:translate(var(--x),var(--y)) scale(1);opacity:0}}
+.led,.beam{animation:beam 1.4s ease-in-out infinite}
+@keyframes beam{50%{opacity:.35}}
+.pressb{transform-box:fill-box;transform-origin:center;animation:press 2.2s ease-in-out infinite}
+@keyframes press{0%,70%,100%{transform:scale(1)}80%{transform:scale(.8)}}
+.swp{animation:swp 2.6s linear infinite}
+@keyframes swp{to{transform:translateX(154px)}}
+.pc2{fill:#a6d75b;opacity:.2;animation:pc 2.6s linear infinite;animation-delay:var(--d,0s)}
+@keyframes pc{0%{opacity:1}35%,100%{opacity:.18}}
+.flick{animation:flick .9s steps(2) infinite}
+@keyframes flick{50%{opacity:.3}}
+.head3{animation:head3 3.2s linear infinite}
+@keyframes head3{0%{transform:translateX(-46px)}80%{transform:translateX(46px)}100%{transform:translateX(-46px)}}
+.lay{fill:none;stroke:#e9c75a;stroke-width:2.5;transform-box:fill-box;transform-origin:0 50%;animation:lay 3.2s linear infinite}
+@keyframes lay{0%{transform:scaleX(0);opacity:1}80%{transform:scaleX(1)}95%{opacity:1}100%{transform:scaleX(1);opacity:0}}
+.sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 2.2s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.farm path{fill:none;stroke:#a6d75b;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.glo{fill:#ff7aa8;animation:beam 2s ease-in-out infinite;animation-delay:var(--d,0s)}
+.wd{animation:wd 1.8s linear infinite;animation-delay:var(--d,0s)}
+@keyframes wd{to{transform:translateY(122px)}}
+.glint{animation:glint 3s ease-in-out infinite}
+@keyframes glint{0%,40%{transform:translateX(0)}100%{transform:translateX(70px)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 8s linear infinite}
+.fallx{transform-box:fill-box;transform-origin:50% 0;animation:fallx 3.4s ease-in infinite}
+@keyframes fallx{0%{transform:translateY(0) scale(.2)}25%{transform:translateY(0) scale(1)}45%{transform:translateY(58px) scale(1)}48%{transform:translateY(62px) scale(1.3,.5);opacity:1}50%,100%{transform:translateY(62px) scale(1.3,.5);opacity:0}}
+.rip{transform-box:fill-box;transform-origin:center;animation:rip 3.4s ease-out infinite}
+@keyframes rip{0%,46%{transform:scale(1);opacity:0}50%{opacity:.9}85%,100%{transform:scale(2.6);opacity:0}}
+.sig{animation:sig 3.4s ease-in-out infinite}
+@keyframes sig{0%,50%{stroke-dashoffset:1}75%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+@media(max-width:900px){.feat{grid-template-columns:minmax(0,1fr)}.feat .art{border-right:0;border-bottom:1px solid var(--line);min-height:0}}
+@media(max-width:640px){.g2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band an" id="work">
+<div class="wrap">
+<div class="head rise"><div><h2>Selected research</h2><span class="rule"></span></div><p>Instruments and food research in the Philippines and Thailand, with partners in Japan and Malaysia.</p></div>
+
+<div class="rise"><article class="card feat tilt">
+<div class="art"><svg viewBox="0 0 520 340" role="img" aria-label="Line drawing of the portable oil checker: a device whose screen draws a light reading, a vial of oil in its holder with light passing through, and colored dots of light rising from it">
+<defs><linearGradient id="sg1" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset=".25" stop-color="#3b82f6"/><stop offset=".45" stop-color="#22c55e"/><stop offset=".65" stop-color="#eab308"/><stop offset=".85" stop-color="#f97316"/><stop offset="1" stop-color="#ef4444"/></linearGradient><linearGradient id="og1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d36a" stop-opacity=".85"/><stop offset="1" stop-color="#8c9a2a" stop-opacity=".85"/></linearGradient></defs>
+<path class="ln D" d="M70 260C34 260 28 304 0 318"/>
+<path class="pulse" d="M70 260C34 260 28 304 0 318" fill="none" stroke="#a6d75b" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="7 93"/>
+<circle class="ld" cx="386" cy="60" r="5" fill="#8b5cf6" style="--x:-40px;--y:-50px"/><circle class="ld" cx="386" cy="60" r="5" fill="#3b82f6" style="--d:-.45s;--x:-12px;--y:-58px"/><circle class="ld" cx="386" cy="60" r="5" fill="#22c55e" style="--d:-.9s;--x:16px;--y:-56px"/><circle class="ld" cx="386" cy="60" r="5" fill="#eab308" style="--d:-1.35s;--x:42px;--y:-48px"/><circle class="ld" cx="386" cy="60" r="5" fill="#f97316" style="--d:-1.8s;--x:64px;--y:-34px"/><circle class="ld" cx="386" cy="60" r="5" fill="#ef4444" style="--d:-2.25s;--x:80px;--y:-16px"/>
+<rect class="gw L" x="70" y="160" width="380" height="140" rx="22"/>
+<rect class="ln W" x="70" y="160" width="380" height="140" rx="22"/>
+<path class="ln D" d="M94 174h332"/>
+<rect class="scr" x="96" y="184" width="196" height="96" rx="10"/>
+<path d="M110 268H278M110 240H278M110 212H278" stroke="#1b2a1f" stroke-width="1.5"/>
+<path class="draw" pathLength="1" d="M110 264L120 263L130 260L140 254L150 242L160 231L170 223L180 220L190 222L200 234L210 252L220 230L230 218L240 213L250 210L260 209L270 211L278 214" fill="none" stroke="url(#sg1)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1"/>
+<circle class="ln T" cx="336" cy="252" r="13"/><circle class="ln G pressb" cx="378" cy="252" r="13"/><circle class="ln L" cx="420" cy="252" r="13"/>
+<rect class="lvl" x="368" y="96" width="36" height="62" rx="6" fill="url(#og1)"/>
+<rect class="ln W" x="362" y="54" width="48" height="110" rx="10"/>
+<path class="ln W" d="M371 64V150" opacity=".45"/>
+<rect class="hold" x="320" y="140" width="132" height="36" rx="9"/>
+<circle class="led" cx="340" cy="112" r="5" fill="#fff7d6"/>
+<path class="beam" d="M347 112H430" stroke="#fff7d6" stroke-width="3" stroke-linecap="round"/>
+<rect class="ln W" x="430" y="100" width="16" height="24" rx="3"/>
+</svg></div>
+<div class="ftx">
+<p class="meta"><span class="tag">2024–2026</span>M.Sc. thesis, Asian Institute of Technology, Thailand</p>
+<h3>A low-cost portable device that checks avocado oil</h3>
+<p>Virgin avocado oil is often mixed with cheaper oils, and checking it usually takes a laboratory and expensive instruments. I built a small device that can make the first check on the spot.</p>
+<p class="lab">What I did</p>
+<ul>
+<li>Designed and built portable units that shine light through an oil sample and read it from violet to near-infrared.</li>
+<li>Wrote the Python software that switches the lights, takes the readings and saves the data.</li>
+<li>Mixed avocado oil with cheaper oils, including palm oil, and built data models that estimate how much was added.</li>
+<li>Checked the device against a laboratory spectrophotometer, and presented it at Universiti Putra Malaysia, where the team also showed me their spectroscopy work.</li>
+</ul>
+<p class="out"><b>Thesis defended on 30 November 2026.</b> “Fabrication and Validation of a Low-Cost Portable VIS–NIR Spectroscopy System for Detecting Adulteration and Assessing the Quality of Virgin Avocado Oil.”</p>
+</div>
+</article></div>
+
+<div class="g2">
+<div class="rise"><article class="card pc tilt">
+<div class="art"><svg viewBox="0 0 320 180" role="img" aria-label="Line drawing of a jackfruit while a laser scanner on a tripod sweeps a red line across it, lighting up the points of a 3D scan">
+<defs><clipPath id="jc2"><ellipse cx="128" cy="98" rx="84" ry="58" transform="rotate(-12 128 98)"/></clipPath></defs>
+<g transform="rotate(-12 128 98)"><ellipse class="gw L" cx="128" cy="98" rx="84" ry="58"/><ellipse class="ln L" cx="128" cy="98" rx="84" ry="58"/><path class="ln L" d="M128 40c0-12 4-20 12-28"/></g>
+<g clip-path="url(#jc2)"><g id="pcg"></g><g class="swp"><rect x="40" y="20" width="26" height="160" fill="#ff6b4a" opacity=".13"/><rect x="51" y="20" width="4" height="160" fill="#ff6b4a"/></g></g>
+<path class="ln D" d="M276 90 262 168M276 90l14 78M276 90v78"/>
+<rect class="ln T" x="256" y="58" width="40" height="30" rx="7"/>
+<circle cx="264" cy="73" r="5" fill="#ff6b4a"/>
+<path class="ln T flick" d="M259 70 189 51M259 74 210 81M259 78 202 116" stroke-dasharray="3 6"/>
+</svg></div>
+<div class="pb2">
+<p class="meta"><span class="tag">2020–2023</span>Visayas State University, Philippines, with Tottori University, Japan</p>
+<h3>Judging jackfruit quality without cutting the fruit</h3>
+<p class="d">As science research assistant, I collected field data with spectrometers, laser scanners (LiDAR) and cameras, prepared the scan data with the Japanese team, and helped link the readings to measured fruit quality.</p>
+</div>
+</article></div>
+
+<div class="rise"><article class="card pc tilt">
+<div class="art"><svg viewBox="0 0 320 180" role="img" aria-label="Line drawing of a food 3D printer whose nozzle slides across, laying a new layer of food paste on a growing shape">
+<path class="ln D" d="M48 22V170M272 22V170"/>
+<rect class="ln W" x="40" y="14" width="240" height="12" rx="6"/>
+<path class="ln D" d="M60 166H260"/>
+<rect class="ln G" x="102" y="146" width="116" height="10" rx="5"/>
+<rect class="ln G" x="106" y="132" width="108" height="10" rx="5"/>
+<rect class="ln G" x="110" y="118" width="100" height="10" rx="5"/>
+<rect class="lay" x="114" y="104" width="92" height="10" rx="5"/>
+<g class="head3"><rect class="gw L" x="136" y="8" width="48" height="26" rx="6"/><rect class="ln L" x="136" y="8" width="48" height="26" rx="6"/><rect class="ln W" x="144" y="34" width="32" height="50" rx="6"/><rect x="148" y="56" width="24" height="25" rx="4" fill="#e9c75a" opacity=".35"/><path class="ln L" d="M150 84h20l-6 12h-8z"/><circle cx="160" cy="101" r="3" fill="#e9c75a"/></g>
+</svg></div>
+<div class="pb2">
+<p class="meta"><span class="tag">Feb–May 2026</span>NSTDA – National Metal and Materials Technology Center (MTEC), Thailand</p>
+<h3>Research support for food 3D printing</h3>
+<p class="d">I set up and ran a food 3D printer for printing trials, prepared the food samples and analyzed the data for the research team.</p>
+</div>
+</article></div>
+
+<div class="rise"><article class="card pc tilt">
+<div class="art"><svg viewBox="0 0 320 180" role="img" aria-label="Line drawing of a vertical farm: lettuce on three shelves sways under glowing grow lights, water drips down a pipe, and a solar panel glints under a turning sun">
+<defs><clipPath id="pnl"><path d="M244 52l40-14 16 28-40 14z"/></clipPath></defs>
+<rect class="ln W" x="62" y="26" width="160" height="146" rx="8"/>
+<path class="ln D" d="M62 74h160M62 122h160"/>
+<rect class="glo" x="70" y="32" width="144" height="4" rx="2"/><rect class="glo" style="--d:-.7s" x="70" y="80" width="144" height="4" rx="2"/><rect class="glo" style="--d:-1.4s" x="70" y="128" width="144" height="4" rx="2"/>
+<g class="farm">
+<g transform="translate(89 74)"><g class="sway" style="--d:-0.0s"><path d="M-13 0c0-10 6-16 13-16s13 6 13 16z"/><path d="M-5 0c0-6 2-10 5-12M5 0c0-6-2-10-5-12"/></g></g>
+<g transform="translate(125 74)"><g class="sway" style="--d:-0.5s"><path d="M-13 0c0-10 6-16 13-16s13 6 13 16z"/><path d="M-5 0c0-6 2-10 5-12M5 0c0-6-2-10-5-12"/></g></g>
+<g transform="translate(161 74)"><g class="sway" style="--d:-1.0s"><path d="M-13 0c0-10 6-16 13-16s13 6 13 16z"/><path d="M-5 0c0-6 2-10 5-12M5 0c0-6-2-10-5-12"/></g></g>
+<g transform="translate(197 74)"><g class="sway" style="--d:-1.5s"><path d="M-13 0c0-10 6-16 13-16s13 6 13 16z"/><path d="M-5 0c0-6 2-10 5-12M5 0c0-6-2-10-5-12"/></g></g>
+<g transform="translate(89 122)"><g class="sway" style="--d:-0.3s"><path d="M-13 0c0-10 6-16 13-16s13 6 13 16z"/><path d="M-5 0c0-6 2-10 5-12M5 0c0-6-2-10-5-12"/></g></g>
+<g transform="translate(125 122)"><g class="sway" style="--d:-0.8s"><path d="M-13 0c0-10 6-16 13-16s13 6 13 16z"/><path d="M-5 0c0-6 2-10 5-12M5 0c0-6-2-10-5-12"/></g></g>
+<g transform="translate(161 122)"><g class="sway" style="--d:-1.3s"><path d="M-13 0c0-10 6-16 13-16s13 6 13 16z"/><path d="M-5 0c0-6 2-10 5-12M5 0c0-6-2-10-5-12"/></g></g>
+<g transform="translate(197 122)"><g class="sway" style="--d:-1.8s"><path d="M-13 0c0-10 6-16 13-16s13 6 13 16z"/><path d="M-5 0c0-6 2-10 5-12M5 0c0-6-2-10-5-12"/></g></g>
+<g transform="translate(89 172)"><g class="sway" style="--d:-0.6s"><path d="M-13 0c0-10 6-16 13-16s13 6 13 16z"/><path d="M-5 0c0-6 2-10 5-12M5 0c0-6-2-10-5-12"/></g></g>
+<g transform="translate(125 172)"><g class="sway" style="--d:-1.1s"><path d="M-13 0c0-10 6-16 13-16s13 6 13 16z"/><path d="M-5 0c0-6 2-10 5-12M5 0c0-6-2-10-5-12"/></g></g>
+<g transform="translate(161 172)"><g class="sway" style="--d:-1.6s"><path d="M-13 0c0-10 6-16 13-16s13 6 13 16z"/><path d="M-5 0c0-6 2-10 5-12M5 0c0-6-2-10-5-12"/></g></g>
+<g transform="translate(197 172)"><g class="sway" style="--d:-2.1s"><path d="M-13 0c0-10 6-16 13-16s13 6 13 16z"/><path d="M-5 0c0-6 2-10 5-12M5 0c0-6-2-10-5-12"/></g></g>
+</g>
+<rect class="ln B" x="46" y="30" width="8" height="140" rx="4"/>
+<circle class="wd" cx="50" cy="40" r="2.6" fill="#60a5fa"/><circle class="wd" style="--d:-.6s" cx="50" cy="40" r="2.6" fill="#60a5fa"/><circle class="wd" style="--d:-1.2s" cx="50" cy="40" r="2.6" fill="#60a5fa"/>
+<path class="ln D" d="M268 78V172"/>
+<path class="ln B" d="M244 52l40-14 16 28-40 14z"/>
+<path class="ln B" d="M264 45l10 28M252 63l40-14" opacity=".55"/>
+<g clip-path="url(#pnl)"><path class="glint" d="M232 84 250 30" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/></g>
+<g transform="translate(292 18)"><g class="spin"><circle class="ln G" r="7"/><path class="ln G" d="M0-15V-11M0 11V15M-15 0H-11M11 0H15M-10.5-10.5-8-8M8 8 10.5 10.5M-10.5 10.5-8 8M8-8 10.5-10.5"/></g></g>
+</svg></div>
+<div class="pb2">
+<p class="meta"><span class="tag">2019</span>B.Sc. thesis, Visayas State University, Philippines</p>
+<h3>A solar-powered vertical farm for lettuce</h3>
+<p class="d">I designed, developed and evaluated an automated vertical farming system for growing lettuce, powered by solar energy.</p>
+</div>
+</article></div>
+
+<div class="rise"><article class="card pc tilt">
+<div class="art"><svg viewBox="0 0 320 180" role="img" aria-label="Line drawing of a biosensor: a pipette drops a sample onto the sensing spot of a test strip, a ripple spreads, and a signal peak appears on a small screen">
+<rect class="ln W" x="196" y="20" width="104" height="70" rx="8"/>
+<path d="M206 76H290" stroke="#2a352d" stroke-width="1.5"/>
+<path class="sig" pathLength="1" d="M206 72h20c8 0 10-38 20-38s12 38 20 38h24" fill="none" stroke="#ff6b4a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1"/>
+<path class="ln W" d="M74 4h24v16l-5 16h-14l-5-16z"/>
+<g class="fallx"><path d="M86 42c7 10 11 16 11 21a11 11 0 0 1-22 0c0-5 4-11 11-21z" fill="#60a5fa" opacity=".9"/></g>
+<rect class="ln W" x="30" y="120" width="250" height="44" rx="10"/>
+<circle cx="86" cy="142" r="12" fill="none" stroke="#ff6b4a" stroke-width="2.5"/>
+<circle class="rip" cx="86" cy="142" r="12" fill="none" stroke="#ff6b4a" stroke-width="2"/>
+<path class="ln D" d="M98 142h126M96 134l14-6h114M96 150l14 6h114"/>
+<rect class="ln W" x="228" y="124" width="40" height="36" rx="4"/>
+</svg></div>
+<div class="pb2">
+<p class="meta"><span class="tag">Lab course project</span>Asian Institute of Technology, Thailand</p>
+<h3>A biosensor for the stress hormone cortisol</h3>
+<p class="d">A laboratory course project on a biosensor that detects cortisol, the body’s main stress hormone.</p>
+</div>
+</article></div>
+</div>
+</div>
+</section>
+
+<style>
+#ai{background:linear-gradient(180deg,var(--bg),#101612 30%,#101612 70%,var(--bg))}
+.g1{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,44px);align-items:center;padding:clamp(20px,3vw,40px);margin-bottom:24px}
+.g1 h3{margin-top:14px;font-size:clamp(24px,2.5vw,32px);font-weight:700}
+.g1 p{margin-top:12px}
+.g1pic{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:center}
+.lens{flex:1 1 250px;max-width:400px;background:radial-gradient(120% 90% at 30% 20%,#14220f,#050804);border:10px solid #1f241e;border-radius:44px 44px 72px 72px;padding:24px 24px 18px;color:#7fe67a;font-size:16px;line-height:1.5;box-shadow:0 0 0 1px #2c342c}
+.win{height:4.5em;overflow:hidden}
+.roll{transition:transform .5s cubic-bezier(.3,.8,.3,1)}
+.roll.jump{transition:none}
+.roll p{margin:0;height:1.5em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#4f8f49;transition:color .4s}
+.roll p.c{color:#c8ffb0;font-weight:600}
+.roll p.c::before{content:"› "}
+.st{display:flex;justify-content:space-between;gap:10px;margin-top:12px!important;padding-top:9px;border-top:1px solid #1f3a1c;font-size:13px;color:#6dbb66;font-variant-numeric:tabular-nums}
+.phone{flex:0 0 120px;position:relative;border:2px solid #3a463d;background:#0b100d;border-radius:22px;padding:22px 10px 12px;text-align:center;font-size:13px;line-height:1.35;color:var(--ink)}
+.vol{position:absolute;right:-7px;top:36px;width:5px;height:34px;border-radius:3px;background:var(--gold)}
+.vol.hit{animation:hit .35s ease-out}
+@keyframes hit{50%{transform:translateX(-3px);background:#fff}}
+.pb{display:flex;gap:6px;margin-top:14px}
+.pb span{flex:1;border-radius:10px;background:var(--s2);border:1px solid var(--line);padding:12px 0;font-weight:600}
+.note{flex-basis:100%;margin:0!important;font-size:14px;color:var(--mute);text-align:center}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.ac{padding:24px}
+.ac h3{margin-top:14px;font-size:19px}
+.ac p{margin-top:8px;font-size:16px}
+.ico{display:block;width:56px;height:56px;margin-bottom:16px;padding:8px;border-radius:14px;background:var(--s2);border:1px solid var(--line);overflow:visible}
+.glide{transform-box:fill-box;transform-origin:center;animation:glide 2.4s ease-in-out infinite alternate}
+@keyframes glide{from{transform:translate(-3px,3px) rotate(-4deg)}to{transform:translate(3px,-3px) rotate(4deg)}}
+.trail{animation:flow 1.2s linear infinite}
+.stm{fill:none;stroke:#dfe7da;stroke-width:2.5;stroke-linecap:round;animation:stm 1.8s ease-out infinite;animation-delay:var(--d,0s)}
+@keyframes stm{0%{transform:translateY(5px);opacity:0}40%{opacity:1}100%{transform:translateY(-8px);opacity:0}}
+.dots{animation:dots .9s linear infinite}
+@keyframes dots{to{stroke-dashoffset:-11}}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 2.2s ease-in-out infinite}
+@keyframes tw{0%,100%{transform:scale(.5) rotate(0);opacity:.4}50%{transform:scale(1.1) rotate(45deg);opacity:1}}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:28px}
+.tools b{color:var(--ink);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{font-size:14px;line-height:1.3;padding:8px 12px;border-radius:10px;background:var(--s2);border:1px solid var(--line);color:#dfe7da;transition:border-color .2s,color .2s,transform .2s}
+.chips li:hover{border-color:rgba(166,215,91,.55);color:var(--ink);transform:translateY(-2px)}
+@media(max-width:1100px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.g1{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.g4{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band an" id="ai">
+<div class="wrap">
+<div class="head rise"><div><h2>I build working tools with AI</h2><span class="rule"></span></div><p>I use AI tools every day for coding, data analysis and documentation. I decide what to build, test it on real hardware and data, and check the results myself.</p></div>
+<div class="rise"><article class="card g1 tilt">
+<div>
+<span class="tag">Working on my glasses</span>
+<h3>A presenter app for smart glasses</h3>
+<p>An Android app for Even Realities G1 smart glasses, built with Claude Code and Expo. My speaker notes appear on the glasses and move one line per press of the phone’s volume keys, while buttons on the phone change the slides.</p>
+<p>Next: slides as a web page that students can follow on their own phones, paired by QR code, then live Thai-to-English translation.</p>
+</div>
+<div class="g1pic">
+<div class="lens" role="img" aria-label="Sample speaker notes scrolling on the glasses">
+<div class="win"><div class="roll" id="roll"><p>Good morning, everyone.</p><p class="c">Today I’ll show you</p><p>how light can tell</p><p>pure oil from a blend,</p><p>with a sensor that</p><p>costs very little.</p><p>&nbsp;</p></div></div>
+<p class="st"><span id="tm">Talking 02:14</span><span id="sl">Slide 3 of 12</span></p>
+</div>
+<div class="phone" aria-hidden="true"><span class="vol" id="vol"></span><span id="ln">Line 2 of 6</span><div class="pb"><span>Back</span><span>Next</span></div></div>
+<p class="note">Sample notes, scrolling on their own here. The gold key is the phone’s volume button.</p>
+</div>
+</article></div>
+<div class="g4">
+<div class="rise"><article class="card ac tilt"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path class="trail" d="M4 56c10-2 16-12 24-14" fill="none" stroke="#55625a" stroke-width="2.5" stroke-dasharray="3 5" stroke-linecap="round"/><g class="glide"><path class="ln L" d="M18 36 58 10 44 52 34 40Z"/><path class="ln L" d="M58 10 34 40 32 50"/></g></svg><span class="tag">Runs every morning</span><h3>Job-search agent</h3><p>A Python agent on GitHub Actions that checks new openings in my field, ranks them against my CV and emails me a short summary.</p></article></div>
+<div class="rise"><article class="card ac tilt"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path class="stm" d="M22 24c-4-5 4-8 0-13"/><path class="stm" style="--d:-.6s" d="M32 24c-4-5 4-8 0-13"/><path class="stm" style="--d:-1.2s" d="M42 24c-4-5 4-8 0-13"/><path class="ln T" d="M8 32h48c0 13-10 22-24 22S8 45 8 32z"/><path class="ln W" d="M6 31h52"/></svg><span class="tag">In progress</span><h3>Restaurant ordering website</h3><p>An online ordering site for a restaurant, starting with the Philippine version.</p></article></div>
+<div class="rise"><article class="card ac tilt"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M6 14h22c10 0 10 18 0 18H22c-10 0-10 18 0 18h36" fill="none" stroke="#26302a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path class="dots" d="M6 14h22c10 0 10 18 0 18H22c-10 0-10 18 0 18h36" fill="none" stroke="#a6d75b" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 11"/></svg><span class="tag">Thesis tool</span><h3>Data pipelines for my sensor</h3><p>Python pipelines that test many combinations of data clean-up and models on my oil readings, with checks that a good score is not just luck.</p></article></div>
+<div class="rise"><article class="card ac tilt"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><rect class="ln W" x="6" y="12" width="52" height="42" rx="7"/><path class="ln W" d="M6 22h52"/><circle cx="13" cy="17" r="2" fill="#ff6b4a"/><circle cx="20" cy="17" r="2" fill="#e9c75a"/><circle cx="27" cy="17" r="2" fill="#a6d75b"/><path class="ln L" d="M22 31l-7 7 7 7M42 31l7 7-7 7M35 29l-6 18"/><g transform="translate(55 9)"><path class="tw" d="M0-7 2-2 7 0 2 2 0 7-2 2-7 0-2-2Z" fill="#e9c75a"/></g></svg><span class="tag">This page</span><h3>This website</h3><p>Planned, written and coded with Claude from my CV and project notes.</p></article></div>
+</div>
+<div class="tools rise"><b>Tools I use</b><ul class="chips"><li>Claude</li><li>Claude Code</li><li>ChatGPT</li><li>Python with Spyder</li><li>GitHub Actions</li><li>Expo</li></ul></div>
+</div>
+</section>
+
+<style>
+.c2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.col{padding:clamp(22px,3vw,34px)}
+.colh{display:flex;align-items:center;gap:12px;font-size:20px}
+.colh svg{width:30px;height:30px;flex:none}
+.tlw{position:relative;margin-top:24px}
+.tl{list-style:none;margin:0;padding:0 0 0 32px;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.bar{position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--acc),#22c55e,var(--gold));transform-origin:top}
+@supports (animation-timeline:view()){.bar{animation:grow2 linear both;animation-timeline:view();animation-range:entry 25% cover 65%}}
+@keyframes grow2{from{transform:scaleY(0)}}
+.tl li{position:relative;padding-bottom:28px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-32px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--acc);box-shadow:0 0 0 5px rgba(166,215,91,.1)}
+.tl b{display:block;margin-top:12px;color:var(--ink);font:600 18px/1.3 Sora,system-ui,sans-serif;letter-spacing:-.01em}
+.org{display:block;margin-top:3px;font-size:15px;color:var(--mute)}
+.tl p{margin-top:8px}
+.tlw+.colh{margin-top:36px}
+@media(max-width:820px){.c2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band an" id="path">
+<div class="wrap">
+<div class="head rise"><div><h2>Experience and education</h2><span class="rule"></span></div><p>Research in the Philippines and Thailand since 2020, from field trials to lab instruments.</p></div>
+<div class="c2">
+<div class="rise"><div class="card col">
+<h3 class="colh"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="ln L" x="4" y="10" width="24" height="17" rx="4"/><path class="ln L" d="M11 10V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3M4 17h24"/></svg>Research experience</h3>
+<div class="tlw"><span class="bar" aria-hidden="true"></span><ol class="tl">
+<li><span class="tag">2024–2026</span><b>Graduate researcher</b><span class="org">Asian Institute of Technology, Thailand</span><p>Built and validated a portable spectroscopy device for avocado oil, with its software and data models.</p></li>
+<li><span class="tag">Feb–May 2026</span><b>Research support, food 3D printing project</b><span class="org">NSTDA – MTEC, Thailand</span><p>Set up and ran the food printer, prepared samples and analyzed the data.</p></li>
+<li><span class="tag">2020–2023</span><b>Science research assistant</b><span class="org">Visayas State University, Philippines</span><p>Field and lab work on jackfruit quality with Tottori University, Japan.</p></li>
+</ol></div>
+</div></div>
+<div class="rise"><div class="card col">
+<h3 class="colh"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln L" d="M2 12 16 5l14 7-14 7z"/><path class="ln L" d="M8 15v7c5 4 11 4 16 0v-7M28 13v8"/></svg>Education</h3>
+<div class="tlw"><span class="bar" aria-hidden="true"></span><ol class="tl">
+<li><span class="tag">2023–2026</span><b>M.Sc. Food Engineering and Bioprocess Technology</b><span class="org">Asian Institute of Technology, Thailand</span><p>Thesis on a low-cost portable device for checking avocado oil.</p></li>
+<li><span class="tag">2014–2019</span><b>B.Sc. Agricultural and Biosystems Engineering</b><span class="org">Visayas State University, Philippines</span><p>Thesis on a solar-powered automated vertical farm for lettuce.</p></li>
+</ol></div>
+<h3 class="colh"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln L" d="M8 4h12l6 6v18H8z"/><path class="ln L" d="M20 4v6h6M12 17h10M12 22h7"/></svg>Writing</h3>
+<div class="tlw"><span class="bar" aria-hidden="true"></span><ol class="tl">
+<li><span class="tag">In preparation</span><b>Review article on food origin traceability</b><span class="org">Journal manuscript</span></li>
+</ol></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<style>
+#skills{padding-top:0}
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.sg{padding:24px}
+.sic{display:grid;place-items:center;width:52px;height:52px;margin-bottom:16px;border-radius:14px;background:var(--s2);border:1px solid var(--line)}
+.sic svg{width:30px;height:30px;overflow:visible}
+.sg .chips{margin-top:16px}
+.bub{animation:bub 2.2s ease-in infinite;animation-delay:var(--d,0s)}
+@keyframes bub{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-12px);opacity:0}}
+.blink{animation:beam 1.2s steps(2) infinite;animation-delay:var(--d,0s)}
+.bars2{transform-box:fill-box;transform-origin:50% 100%;animation:eq 1s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.talk{transform-box:fill-box;transform-origin:center;animation:tip 1.8s ease-in-out infinite;animation-delay:var(--d,0s)}
+@media(max-width:1000px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band an" id="skills">
+<div class="wrap">
+<div class="head rise"><div><h2>Skills</h2><span class="rule"></span></div></div>
+<div class="sk">
+<div class="rise"><div class="card sg tilt"><span class="sic"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln L" d="M12 3v9L5 25a3 3 0 0 0 3 4h16a3 3 0 0 0 3-4l-7-13V3M10 3h12"/><circle class="bub" cx="14" cy="24" r="1.8" fill="#a6d75b"/><circle class="bub" style="--d:-.8s" cx="19" cy="22" r="1.4" fill="#a6d75b"/><circle class="bub" style="--d:-1.5s" cx="16" cy="26" r="1.2" fill="#a6d75b"/></svg></span><h3>Food and laboratory</h3><ul class="chips"><li>Food quality and adulteration testing</li><li>Sample preparation</li><li>UV–Vis spectrophotometry</li><li>Color measurement (CIELAB)</li><li>Food 3D printing</li></ul></div></div>
+<div class="rise"><div class="card sg tilt"><span class="sic"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="ln L" x="8" y="8" width="16" height="16" rx="3"/><path class="ln D" d="M12 3v5M20 3v5M12 24v5M20 24v5M3 12h5M3 20h5M24 12h5M24 20h5"/><circle class="blink" cx="16" cy="16" r="3" fill="#e9c75a"/></svg></span><h3>Instruments and electronics</h3><ul class="chips"><li>Portable VIS–NIR spectroscopy</li><li>LiDAR and camera imaging</li><li>Arduino, ESP32 and Raspberry Pi</li><li>Sensor setup and troubleshooting</li></ul></div></div>
+<div class="rise"><div class="card sg tilt"><span class="sic"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln D" d="M4 28h24"/><rect class="bars2" x="7" y="14" width="4" height="13" rx="1.5" fill="#3b82f6"/><rect class="bars2" style="--d:-.4s" x="14" y="8" width="4" height="19" rx="1.5" fill="#22c55e"/><rect class="bars2" style="--d:-.8s" x="21" y="11" width="4" height="16" rx="1.5" fill="#eab308"/></svg></span><h3>Data and code</h3><ul class="chips"><li>Python: NumPy, pandas, scikit-learn, Matplotlib</li><li>Machine learning for sensor data</li><li>Data logging and visualization</li><li>Planning trials and experiments</li></ul></div></div>
+<div class="rise"><div class="card sg tilt"><span class="sic"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln L" d="M4 7h16v11H11l-5 4v-4H4z"/><path class="ln W" d="M22 13h6v10h-2v4l-4-4h-6v-2"/><circle class="talk" cx="9" cy="12.5" r="1.3" fill="#a6d75b"/><circle class="talk" style="--d:-.3s" cx="12.5" cy="12.5" r="1.3" fill="#a6d75b"/><circle class="talk" style="--d:-.6s" cx="16" cy="12.5" r="1.3" fill="#a6d75b"/></svg></span><h3>Working with people</h3><ul class="chips"><li>Presenting and demonstrating</li><li>International teamwork with Japan and Malaysia</li><li>Technical writing</li></ul></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.ct{position:relative;overflow:hidden;text-align:center;border-top:1px solid var(--line)}
+.ct::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 50% 0%,rgba(166,215,91,.12),transparent 70%);pointer-events:none}
+.ct .wrap{position:relative}
+.big{display:inline-flex;align-items:center;gap:.22em;font-size:clamp(42px,7.4vw,100px);font-weight:800;letter-spacing:-.05em}
+.big svg{width:.78em;height:.78em;flex:none;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(.12em)}}
+.lead{margin:20px auto 0;max-width:58ch;font-size:18px}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+.cbox{max-width:760px;margin:44px auto 0;padding:2px;border-radius:24px;background:conic-gradient(from var(--a),#8b5cf6,#3b82f6,#22c55e,#eab308,#f97316,#ef4444,#8b5cf6);animation:turn 6s linear infinite}
+@keyframes turn{to{--a:360deg}}
+.cin{display:grid;gap:22px;padding:clamp(22px,4vw,40px);border-radius:22px;background:#111713;text-align:left}
+.crow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.lbl{font-size:14px;color:var(--mute);font-weight:600}
+.mail{display:inline-block;margin-top:4px;font:700 clamp(19px,2.6vw,28px)/1.25 Sora,system-ui,sans-serif;color:var(--ink);text-decoration:none;overflow-wrap:anywhere;letter-spacing:-.02em}
+.mail:hover{color:var(--acc)}
+#cmsg{display:block;min-height:0;margin-top:-10px;font-size:14px;color:var(--acc)}
+.crow2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-top:20px;border-top:1px solid var(--line)}
+.crow2 p+p{margin-top:2px;color:var(--ink);font-weight:500}
+.ft{border-top:1px solid var(--line);padding:28px var(--g) 22px;font-size:14px;color:var(--mute)}
+.ft .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.ft nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+.ft nav a{text-decoration:none;color:var(--txt);min-height:44px;display:flex;align-items:center}
+.ft nav a:hover{color:var(--ink)}
+.soc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.sl{display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;background:var(--s2);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .2s,border-color .2s}
+.sl:hover{transform:translateY(-2px);border-color:rgba(166,215,91,.55)}
+.sl svg{width:38px;height:38px;flex:none;padding:8px;border-radius:10px;color:var(--acc);background:rgba(166,215,91,.1)}
+.sl span{display:flex;flex-direction:column;min-width:0}
+.sl b{font-weight:600;line-height:1.3}
+.sl small{font-size:13px;line-height:1.35;color:var(--mute);overflow-wrap:anywhere}
+.fsoc{display:flex;gap:8px;margin-left:auto}
+.fsoc a{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);color:var(--txt);transition:color .2s,border-color .2s}
+.fsoc a:hover{color:var(--acc);border-color:rgba(166,215,91,.55)}
+.fsoc svg{width:20px;height:20px}
+@media(max-width:700px){.soc{grid-template-columns:minmax(0,1fr)}.fsoc{margin-left:0}}
+.fb{margin-top:10px}
+.av{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.fm span{display:flex;flex-direction:column}
+.fm small{font:500 13px/1.35 "DM Sans",system-ui,sans-serif;color:var(--mute);letter-spacing:0}
+@media(max-width:600px){.crow2{grid-template-columns:minmax(0,1fr)}.crow .btn{width:100%}}
+</style>
+<section class="band ct an" id="contact">
+<div class="wrap">
+<h2 class="big rise">Get in touch<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="#a6d75b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></h2>
+<p class="lead">I’m finishing my M.Sc. and open to food R&amp;D, analytical instrument and data roles in Thailand, Europe and the Philippines. References from my professors are available on request.</p>
+<div class="cbox"><div class="cin">
+<div class="crow"><div><p class="lbl">Email me</p><a class="mail" href="mailto:dante.c.dagandanan@gmail.com">dante.c.dagandanan@gmail.com</a></div><button class="btn pri" id="copy" type="button">Copy email</button></div>
+<span id="cmsg" role="status" aria-live="polite"></span>
+<div class="soc">
+<a class="sl" href="https://www.linkedin.com/in/dante-dagandanan"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="11" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5.8 16.2c.6-1.7 1.8-2.6 3.2-2.6s2.6.9 3.2 2.6M14.5 10h4M14.5 13.5h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span><b>LinkedIn</b><small>dante-dagandanan</small></span></a>
+<a class="sl" href="https://wa.me/639300206551"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h3l1.4 4-2 1.3a11 11 0 0 0 5.8 5.8l1.3-2 4 1.4v3c0 1.1-.9 2-2 2A16.5 16.5 0 0 1 5 5.5c0-1.1.9-2 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span><b>WhatsApp</b><small>+63 930 020 6551</small></span></a>
+<a class="sl" href="https://line.me/ti/p/~dante.c.dagandanan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5C4 5.1 5.1 4 6.5 4h11C18.9 4 20 5.1 20 6.5v7c0 1.4-1.1 2.5-2.5 2.5H11l-4.5 4v-4h0C5.1 16 4 14.9 4 13.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 10h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span><b>LINE</b><small>dante.c.dagandanan</small></span></a>
+</div>
+<div class="crow2"><div><p class="lbl">Based in</p><p>Pathum Thani, Thailand</p></div><div><p class="lbl">Languages</p><p>English, fluent</p></div></div>
+</div></div>
+</div>
+</section>
+<footer class="ft">
+<div class="wrap"><a class="mark fm" href="#top"><img class="av" src="img/dante.jpg" alt="" width="46" height="46"><span>Dante C. Dagandanan<small>Food and agricultural engineer</small></span></a><div class="fsoc"><a href="https://www.linkedin.com/in/dante-dagandanan" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="11" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5.8 16.2c.6-1.7 1.8-2.6 3.2-2.6s2.6.9 3.2 2.6M14.5 10h4M14.5 13.5h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><a href="https://wa.me/639300206551" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h3l1.4 4-2 1.3a11 11 0 0 0 5.8 5.8l1.3-2 4 1.4v3c0 1.1-.9 2-2 2A16.5 16.5 0 0 1 5 5.5c0-1.1.9-2 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></a><a href="https://line.me/ti/p/~dante.c.dagandanan" aria-label="LINE"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5C4 5.1 5.1 4 6.5 4h11C18.9 4 20 5.1 20 6.5v7c0 1.4-1.1 2.5-2.5 2.5H11l-4.5 4v-4h0C5.1 16 4 14.9 4 13.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 10h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a></div><nav aria-label="Footer"><a href="#work">Work</a><a href="#ai">AI</a><a href="#path">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div>
+<div class="wrap fb"><span>© 2026 Dante C. Dagandanan</span><span>Designed and built with Claude. Updated December 2026.</span></div>
+</footer>
+
+<script>
+{
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
+const root=document.documentElement,prog=document.querySelector('.prog');
+if(!CSS.supports('animation-timeline','scroll()')){let tk=false;const up=()=>{tk=false;const m=root.scrollHeight-root.clientHeight;prog.style.setProperty('--p',m>0?(root.scrollTop/m).toFixed(4):'0')};addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(up)}},{passive:true});up()}
+const orb=document.getElementById('orb');
+if(still&&orb.pauseAnimations)orb.pauseAnimations();
+const io=new IntersectionObserver(es=>es.forEach(e=>{e.target.classList.toggle('off',!e.isIntersecting);if(e.target.id==='top'&&!still&&orb.pauseAnimations){e.isIntersecting?orb.unpauseAnimations():orb.pauseAnimations()}}),{rootMargin:'120px 0px'});
+document.querySelectorAll('.an').forEach(el=>io.observe(el));
+const pg=document.getElementById('pcg');
+if(pg){let h='';const c=Math.cos(12*Math.PI/180),s=Math.sin(12*Math.PI/180);for(let x=50;x<=208;x+=13)for(let y=44;y<=154;y+=12){const dx=x-128,dy=y-98,u=c*dx-s*dy,v=s*dx+c*dy;if((u/84)**2+(v/58)**2<.86){h+=`<circle class="pc2" cx="${x}" cy="${y}" r="2.1" style="--d:${((x-53)/154*2.6-2.6).toFixed(2)}s"/>`}}pg.innerHTML=h}
+if(!still){
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,n=+el.dataset.n,sf=el.dataset.s||'';let t0=null;const step=t=>{if(t0===null)t0=t;const p=Math.min(1,(t-t0)/1300);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+sf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(el=>cio.observe(el));
+}
+if(fine&&!still){
+document.querySelectorAll('.card').forEach(cd=>{const tilt=cd.classList.contains('tilt');cd.addEventListener('pointermove',e=>{const r=cd.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;cd.style.setProperty('--mx',(x*100).toFixed(1)+'%');cd.style.setProperty('--my',(y*100).toFixed(1)+'%');if(tilt)cd.style.transform=`perspective(1100px) rotateX(${((.5-y)*4).toFixed(2)}deg) rotateY(${((x-.5)*5).toFixed(2)}deg) translateY(-4px)`});cd.addEventListener('pointerleave',()=>{cd.style.transform=''})});
+const hero=document.getElementById('top'),spot=document.getElementById('spot');
+hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();spot.style.setProperty('--sx',(e.clientX-r.left-280)+'px');spot.style.setProperty('--sy',(e.clientY-r.top-280)+'px')});
+}
+const roll=document.getElementById('roll'),tm=document.getElementById('tm'),sl=document.getElementById('sl'),vol=document.getElementById('vol'),lnEl=document.getElementById('ln');
+const ps=[...roll.children];let k=1,sec=134,slide=3;
+const show=()=>{ps.forEach((p,i)=>p.className=i===k?'c':'');roll.style.transform=`translateY(${-(k-1)*1.5}em)`;lnEl.textContent=`Line ${k+1} of 6`};
+show();
+if(!still){
+setInterval(()=>{sec++;tm.textContent=`Talking ${String(Math.floor(sec/60)).padStart(2,'0')}:${String(sec%60).padStart(2,'0')}`},1000);
+setInterval(()=>{if(document.hidden)return;k++;if(k>ps.length-2){k=1;slide=slide>=12?3:slide+1;sl.textContent=`Slide ${slide} of 12`;roll.classList.add('jump');show();void roll.offsetHeight;roll.classList.remove('jump');return}vol.classList.remove('hit');void vol.offsetWidth;vol.classList.add('hit');show()},2200);
+}
+const cb=document.getElementById('copy'),cm=document.getElementById('cmsg');
+cb.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('dante.c.dagandanan@gmail.com');cm.textContent='Email address copied.'}catch(e){cm.textContent='Copying is blocked here. Select the address above instead.'}});
+}
+</script>
+</body>
+</html>

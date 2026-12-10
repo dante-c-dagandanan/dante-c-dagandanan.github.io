@@ -103,8 +103,9 @@ a{color:inherit}
 .w{display:inline-block;white-space:nowrap;animation:up .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--n)*110ms)}
 @keyframes up{from{transform:translateY(.5em);opacity:0}}
 .role{margin-top:18px;font:700 clamp(24px,2.7vw,34px)/1.15 Sora,"DM Sans",system-ui,sans-serif;letter-spacing:-.02em;color:var(--acc)}
-.hchips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
-.hchips li{font-size:15px;font-weight:500;line-height:1.3;padding:7px 13px;border-radius:999px;background:rgba(20,26,22,.8);border:1px solid var(--line);color:#dfe7da}
+.hchips{display:flex;flex-wrap:wrap;gap:2px 0;margin:10px 0 0;padding:0;list-style:none}
+.hchips li{font-size:16px;font-weight:500;line-height:1.5;color:var(--mute)}
+.hchips li:not(:last-child)::after{content:"·";margin:0 10px;color:#5d6a5f}
 .hi p{max-width:52ch}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .hs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:4px 0 0;padding:0;list-style:none}

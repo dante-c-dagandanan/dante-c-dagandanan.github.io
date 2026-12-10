@@ -84,7 +84,7 @@ a{color:inherit}
 <div class="prog" aria-hidden="true"></div>
 <nav class="nav" aria-label="Main"><div class="wrap">
 <a class="mark" href="#top"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Dante C. Dagandanan</a>
-<div class="links"><a href="#work">Work</a><a href="#games">Games</a><a href="#ai">AI</a><a href="#path">Experience</a><a class="x" href="#skills">Skills</a><a class="m" href="#contact">Contact</a><a class="btn pri" href="#contact">Get in touch</a></div>
+<div class="links"><a href="#work">Work</a><a href="#path">Experience</a><a class="x" href="#skills">Skills</a><a href="#ai">AI</a><a href="#games">Games</a><a class="m" href="#contact">Contact</a><a class="btn pri" href="#contact">Get in touch</a></div>
 </div></nav>
 
 <style>
@@ -139,8 +139,8 @@ a{color:inherit}
 <ul class="hchips"><li>R&amp;D via Spectroscopy &amp; Chemometrics</li><li>Machine Learning &amp; IoT</li><li>Food Quality Assessment</li><li>Agricultural &amp; Biosystems Engineer</li></ul>
 </div>
 <div class="hi">
-<p>I build low-cost instruments that check food quality with light, and I turn their readings into answers with data and AI. I’m from the Philippines, finishing my M.Sc. at the Asian Institute of Technology in Thailand, with more than five years of hands-on research.</p>
-<div class="cta"><a class="btn pri" href="#work">See my work<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn" href="#games">Play the science games</a></div>
+<p>I build low-cost instruments that check food quality with light, and I turn their readings into answers with data and AI. I’m from the Philippines and have just completed my M.Sc. in Food Engineering at the Asian Institute of Technology in Thailand (thesis defended November 2026), with more than five years of hands-on research.</p>
+<div class="cta"><a class="btn pri" href="#work">See my work<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn" href="#path">See my experience</a></div>
 </div>
 <ul class="hs">
 <li><b data-n="5" data-s="+">5+</b><span>years of hands-on research</span></li>
@@ -407,74 +407,76 @@ a{color:inherit}
 </section>
 
 <style>
-.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-areas:"a c" "d c";gap:6px clamp(20px,3vw,44px);align-items:center;padding:clamp(20px,3vw,36px);margin-bottom:24px}
-.dm-a{grid-area:a;align-self:end}
-.dm-c{grid-area:c}
-.dm-d{grid-area:d;align-self:start}
-.demo h3{margin-top:14px;font-size:clamp(24px,2.5vw,30px);font-weight:700}
-.demo p{margin-top:12px}
-.dm-l{display:flex;justify-content:space-between;gap:12px;margin-top:12px;color:var(--ink);font-weight:600}
-.dm-l output{color:var(--acc);font-variant-numeric:tabular-nums}
-.demo input{display:block;width:100%;height:44px;margin:0;accent-color:var(--acc);cursor:pointer}
-.demo .dm-o{margin-top:4px;padding:12px 16px;border-radius:14px;background:var(--s2);border:1px solid var(--line);color:var(--ink);font-weight:500}
-.demo .btn{margin-top:18px}
-.dm-b{height:230px;display:flex;align-items:flex-end;gap:8px;padding:16px 16px 0;border-radius:16px;background:#0a0e0c;border:1px solid var(--line)}
-.dm-b i{flex:1 1 0;border-radius:6px 6px 0 0;transition:height .25s}
-.dm-x{display:flex;justify-content:space-between;gap:8px;margin-top:10px;font-size:14px;color:var(--mute)}
-.pgc{margin:0 0 16px;color:var(--acc);font-weight:600}
-.pgc:empty{display:none}
-.pg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.gc{display:flex;flex-direction:column;gap:10px;height:100%;padding:22px}
-.gc .ico{margin-bottom:6px}
-.gc .tag{align-self:flex-start}
-.gc h3{font-size:19px}
-.gc p{flex-grow:1;font-size:16px}
-.gc-b{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
-.gc .btn{min-height:44px;padding:0 18px}
-.gc-s{display:flex;gap:2px}
-.gc-s .st{width:20px;height:20px}
-.gc.won{border-color:rgba(166,215,91,.45)}
-.pgn{margin-top:22px;font-size:14px;color:var(--mute)}
-@media(max-width:1100px){.pg{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:820px){.pg{grid-template-columns:repeat(2,minmax(0,1fr))}.demo{grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "c" "d";gap:16px}.dm-b{height:190px}}
-@media(max-width:520px){.pg{grid-template-columns:minmax(0,1fr)}}
+.c2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.col{padding:clamp(22px,3vw,34px)}
+.colh{display:flex;align-items:center;gap:12px;font-size:20px}
+.colh svg{width:30px;height:30px;flex:none}
+.tlw{position:relative;margin-top:24px}
+.tl{list-style:none;margin:0;padding:0 0 0 32px;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.bar{position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--acc),#22c55e,var(--gold));transform-origin:top}
+@supports (animation-timeline:view()){.bar{animation:grow2 linear both;animation-timeline:view();animation-range:entry 25% cover 65%}}
+@keyframes grow2{from{transform:scaleY(0)}}
+.tl li{position:relative;padding-bottom:28px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-32px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--acc);box-shadow:0 0 0 5px rgba(166,215,91,.1)}
+.tl b{display:block;margin-top:12px;color:var(--ink);font:600 18px/1.3 Sora,system-ui,sans-serif;letter-spacing:-.01em}
+.org{display:block;margin-top:3px;font-size:15px;color:var(--mute)}
+.tl p{margin-top:8px}
+.tlw+.colh{margin-top:36px}
+@media(max-width:820px){.c2{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band an" id="games">
+<section class="band an" id="path">
 <div class="wrap">
-<div class="head rise"><div><h2>Science playground</h2><span class="rule"></span></div><p>Twelve short games that show how my work really works. No science background needed, and each takes a minute or two.</p></div>
-<div class="rise"><article class="card demo">
-<div class="dm-a">
-<span class="tag">Try it right here</span>
-<h3>How does light catch fake oil?</h3>
-<p>Drag the slider to pour cheap oil into pure avocado oil. The colors of light that pass through change, and that change is what my sensor reads.</p>
+<div class="head rise"><div><h2>Experience and education</h2><span class="rule"></span></div><p>Research in the Philippines and Thailand since 2020, from field trials to lab instruments.</p></div>
+<div class="c2">
+<div class="rise"><div class="card col">
+<h3 class="colh"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="ln L" x="4" y="10" width="24" height="17" rx="4"/><path class="ln L" d="M11 10V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3M4 17h24"/></svg>Research experience</h3>
+<div class="tlw"><span class="bar" aria-hidden="true"></span><ol class="tl">
+<li><span class="tag">2024–2026</span><b>Graduate researcher</b><span class="org">Asian Institute of Technology, Thailand</span><p>Built and validated a portable spectroscopy device for avocado oil, with its software and data models.</p></li>
+<li><span class="tag">Feb–May 2026</span><b>Research support, food 3D printing project</b><span class="org">NSTDA – MTEC, Thailand</span><p>Set up and ran the food printer, prepared samples and analyzed the data.</p></li>
+<li><span class="tag">2020–2023</span><b>Science research assistant</b><span class="org">Visayas State University, Philippines</span><p>Field and lab work on jackfruit quality with Tottori University, Japan.</p></li>
+</ol></div>
+</div></div>
+<div class="rise"><div class="card col">
+<h3 class="colh"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln L" d="M2 12 16 5l14 7-14 7z"/><path class="ln L" d="M8 15v7c5 4 11 4 16 0v-7M28 13v8"/></svg>Education</h3>
+<div class="tlw"><span class="bar" aria-hidden="true"></span><ol class="tl">
+<li><span class="tag">2023–2026</span><b>M.Sc. Food Engineering and Bioprocess Technology</b><span class="org">Asian Institute of Technology, Thailand</span><p>Thesis on a low-cost portable device for checking avocado oil.</p></li>
+<li><span class="tag">2014–2019</span><b>B.Sc. Agricultural and Biosystems Engineering</b><span class="org">Visayas State University, Philippines</span><p>Thesis on a solar-powered automated vertical farm for lettuce.</p></li>
+</ol></div>
+<h3 class="colh"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln L" d="M8 4h12l6 6v18H8z"/><path class="ln L" d="M20 4v6h6M12 17h10M12 22h7"/></svg>Writing</h3>
+<div class="tlw"><span class="bar" aria-hidden="true"></span><ol class="tl">
+<li><span class="tag">In preparation</span><b>Review article on food origin traceability</b><span class="org">Journal manuscript</span></li>
+</ol></div>
+</div></div>
 </div>
-<div class="dm-c">
-<div class="dm-b" id="demo-bars" role="img" aria-label="Bars showing how much light of each color passes through the oil"><i style="background:#8b5cf6"></i><i style="background:#3b82f6"></i><i style="background:#06b6d4"></i><i style="background:#22c55e"></i><i style="background:#a3e635"></i><i style="background:#eab308"></i><i style="background:#ef4444"></i><i style="background:#f97316"></i><i style="background:#7d8a80"></i><i style="background:#5d6a60"></i></div>
-<div class="dm-x"><span>Violet light</span><span>Red light</span><span>Near-infrared</span></div>
 </div>
-<div class="dm-d">
-<label class="dm-l" for="demo-mix"><span>Cheap oil added</span><output id="demo-v" for="demo-mix">20%</output></label>
-<input id="demo-mix" type="range" min="0" max="50" step="1" value="20">
-<p class="dm-o" id="demo-out" role="status">Sensor says: mixed oil. About 20% is not avocado oil.</p>
-<button class="btn pri" type="button" data-game="oil">Play the full game<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</section>
+
+<style>
+#skills{padding-top:0}
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.sg{padding:24px}
+.sic{display:grid;place-items:center;width:52px;height:52px;margin-bottom:16px;border-radius:14px;background:var(--s2);border:1px solid var(--line)}
+.sic svg{width:30px;height:30px;overflow:visible}
+.sg .chips{margin-top:16px}
+.bub{animation:bub 2.2s ease-in infinite;animation-delay:var(--d,0s)}
+@keyframes bub{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-12px);opacity:0}}
+.blink{animation:beam 1.2s steps(2) infinite;animation-delay:var(--d,0s)}
+.bars2{transform-box:fill-box;transform-origin:50% 100%;animation:eq 1s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.talk{transform-box:fill-box;transform-origin:center;animation:tip 1.8s ease-in-out infinite;animation-delay:var(--d,0s)}
+@media(max-width:1000px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band an" id="skills">
+<div class="wrap">
+<div class="head rise"><div><h2>Skills</h2><span class="rule"></span></div></div>
+<div class="sk">
+<div class="rise"><div class="card sg tilt"><span class="sic"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln L" d="M12 3v9L5 25a3 3 0 0 0 3 4h16a3 3 0 0 0 3-4l-7-13V3M10 3h12"/><circle class="bub" cx="14" cy="24" r="1.8" fill="#a6d75b"/><circle class="bub" style="--d:-.8s" cx="19" cy="22" r="1.4" fill="#a6d75b"/><circle class="bub" style="--d:-1.5s" cx="16" cy="26" r="1.2" fill="#a6d75b"/></svg></span><h3>Food and laboratory</h3><ul class="chips"><li>Food quality and adulteration testing</li><li>Sample preparation</li><li>UV–Vis spectrophotometry</li><li>Color measurement (CIELAB)</li><li>Food 3D printing</li></ul></div></div>
+<div class="rise"><div class="card sg tilt"><span class="sic"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="ln L" x="8" y="8" width="16" height="16" rx="3"/><path class="ln D" d="M12 3v5M20 3v5M12 24v5M20 24v5M3 12h5M3 20h5M24 12h5M24 20h5"/><circle class="blink" cx="16" cy="16" r="3" fill="#e9c75a"/></svg></span><h3>Instruments and electronics</h3><ul class="chips"><li>Portable VIS–NIR spectroscopy</li><li>LiDAR and camera imaging</li><li>Arduino, ESP32 and Raspberry Pi</li><li>Sensor setup and troubleshooting</li></ul></div></div>
+<div class="rise"><div class="card sg tilt"><span class="sic"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln D" d="M4 28h24"/><rect class="bars2" x="7" y="14" width="4" height="13" rx="1.5" fill="#3b82f6"/><rect class="bars2" style="--d:-.4s" x="14" y="8" width="4" height="19" rx="1.5" fill="#22c55e"/><rect class="bars2" style="--d:-.8s" x="21" y="11" width="4" height="16" rx="1.5" fill="#eab308"/></svg></span><h3>Data and code</h3><ul class="chips"><li>Python: NumPy, pandas, scikit-learn, Matplotlib</li><li>Machine learning for sensor data</li><li>Data logging and visualization</li><li>Planning trials and experiments</li></ul></div></div>
+<div class="rise"><div class="card sg tilt"><span class="sic"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln L" d="M4 7h16v11H11l-5 4v-4H4z"/><path class="ln W" d="M22 13h6v10h-2v4l-4-4h-6v-2"/><circle class="talk" cx="9" cy="12.5" r="1.3" fill="#a6d75b"/><circle class="talk" style="--d:-.3s" cx="12.5" cy="12.5" r="1.3" fill="#a6d75b"/><circle class="talk" style="--d:-.6s" cx="16" cy="12.5" r="1.3" fill="#a6d75b"/></svg></span><h3>Working with people</h3><ul class="chips"><li>Presenting and demonstrating</li><li>International teamwork with Japan and Malaysia</li><li>Technical writing</li></ul></div></div>
 </div>
-</article></div>
-<p class="pgc" id="pg-count" role="status"></p>
-<div class="pg">
-<div class="rise"><article class="card gc tilt" data-id="oil"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v8l-5 9a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-9V3M7 3h10M7 16h10"/></g></svg><span class="tag">Spectroscopy</span><h3>Spot the fake oil</h3><p>Shine light through five oil samples, read each light fingerprint and catch the one mixed with cheap oil.</p><div class="gc-b"><button class="btn" type="button" data-game="oil" aria-label="Play Spot the fake oil">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
-<div class="rise"><article class="card gc tilt" data-id="ml"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="7" r="2"/><circle cx="9" cy="16" r="2"/><circle cx="17" cy="6" r="2"/><circle cx="18" cy="15" r="2"/><path d="M3 21 21 3"/></g></svg><span class="tag">Machine learning</span><h3>Train the machine</h3><p>Draw the line between pure and mixed samples, then watch the computer learn its own and test you both.</p><div class="gc-b"><button class="btn" type="button" data-game="ml" aria-label="Play Train the machine">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
-<div class="rise"><article class="card gc tilt" data-id="vision"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></g></svg><span class="tag">Computer vision</span><h3>Ripe or not?</h3><p>See jackfruit the way a camera does, as numbers, and build the rule that sorts ripe from unripe, even in shade.</p><div class="gc-b"><button class="btn" type="button" data-game="vision" aria-label="Play Ripe or not?">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
-<div class="rise"><article class="card gc tilt" data-id="boil"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v10.5a4 4 0 1 1-4 0V3a2 2 0 0 1 4 0zM10 9v7"/><path d="M17 5h4M17 9h3M17 13h4"/></g></svg><span class="tag">Thermodynamics</span><h3>Boil it cooler</h3><p>Pump air out of a chamber and watch water boil far below 100 °C, the trick behind gentle food drying.</p><div class="gc-b"><button class="btn" type="button" data-game="boil" aria-label="Play Boil it cooler">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
-<div class="rise"><article class="card gc tilt" data-id="stats"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M6 21v-6M10 21V9M14 21V5M18 21v-9"/></g></svg><span class="tag">Statistics</span><h3>Lucky sample?</h3><p>Test bottles from a batch of 400 and decide when the average can be trusted. Fewer tests, more stars.</p><div class="gc-b"><button class="btn" type="button" data-game="stats" aria-label="Play Lucky sample?">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
-<div class="rise"><article class="card gc tilt" data-id="print"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v5H7zM10 8h4l-1 4h-2zM6 16h12M8 19h8M4 22h16"/></g></svg><span class="tag">Food 3D printing</span><h3>Print the snack</h3><p>Steer the speed and the push while the printer runs to lay six neat layers. The paste changes twice.</p><div class="gc-b"><button class="btn" type="button" data-game="print" aria-label="Play Print the snack">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
-<div class="rise"><article class="card gc tilt" data-id="farm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 4-13 8-13s8 5 8 13zM12 7V3M9 20c0-5 1-8 3-10M15 20c0-5-1-8-3-10"/></g></svg><span class="tag">IoT and sensors</span><h3>Smart farm</h3><p>Grow lettuce to harvest in three days on solar power, by hand or with sensor rules that run the farm for you.</p><div class="gc-b"><button class="btn" type="button" data-game="farm" aria-label="Play Smart farm">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
-<div class="rise"><article class="card gc tilt" data-id="light"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="5.5"/><circle cx="15" cy="9" r="5.5"/><circle cx="12" cy="15" r="5.5"/></g></svg><span class="tag">Science for everyone</span><h3>Mix the light</h3><p>Blend red, green and blue lamps to match five target colors, and learn why screens only need three.</p><div class="gc-b"><button class="btn" type="button" data-game="light" aria-label="Play Mix the light">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
-<div class="rise"><article class="card gc tilt" data-id="heat"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M2 9c2-1 2 1 4 0M2 15c2-1 2 1 4 0M18 9c2-1 2 1 4 0M18 15c2-1 2 1 4 0"/><circle cx="12" cy="12" r="2"/></g></svg><span class="tag">Heat transfer</span><h3>Cook it through</h3><p>Watch heat creep into a can of food. Make the center safe before the outside overcooks.</p><div class="gc-b"><button class="btn" type="button" data-game="heat" aria-label="Play Cook it through">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
-<div class="rise"><article class="card gc tilt" data-id="coffee"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M5 6c3 9 8 12 15 12.5"/></g></svg><span class="tag">Differential equations</span><h3>Cool the coffee</h3><p>Guess how a hot drink cools, then see one simple rule of change draw the real curve.</p><div class="gc-b"><button class="btn" type="button" data-game="coffee" aria-label="Play Cool the coffee">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
-<div class="rise"><article class="card gc tilt" data-id="gears"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="12" r="4.5"/><circle cx="8.5" cy="12" r="1"/><circle cx="18" cy="8" r="3"/><path d="M8.5 5.5V7M8.5 17v1.5M2 12h2M13 12h2M18 3.5V5M18 11v1.5"/></g></svg><span class="tag">Mechanical engineering</span><h3>Gear up</h3><p>Pick gear sizes so one motor can whip cream fast and knead heavy dough slowly.</p><div class="gc-b"><button class="btn" type="button" data-game="gears" aria-label="Play Gear up">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
-<div class="rise"><article class="card gc tilt" data-id="dry"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15c2-2 0-4 2-6M12 15c2-2 0-4 2-6M17 15c2-2 0-4 2-6"/></g></svg><span class="tag">Food processing</span><h3>Dry the mango</h3><p>Run a hot-air dryer: set heat, air and time so every slice comes out perfectly dried, not wet or burnt.</p><div class="gc-b"><button class="btn" type="button" data-game="dry" aria-label="Play Dry the mango">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
-</div>
-<p class="pgn">The games use simplified models made for learning, not my measured data.</p>
 </div>
 </section>
 
@@ -552,76 +554,77 @@ a{color:inherit}
 </section>
 
 <style>
-.c2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.col{padding:clamp(22px,3vw,34px)}
-.colh{display:flex;align-items:center;gap:12px;font-size:20px}
-.colh svg{width:30px;height:30px;flex:none}
-.tlw{position:relative;margin-top:24px}
-.tl{list-style:none;margin:0;padding:0 0 0 32px;position:relative}
-.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
-.bar{position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--acc),#22c55e,var(--gold));transform-origin:top}
-@supports (animation-timeline:view()){.bar{animation:grow2 linear both;animation-timeline:view();animation-range:entry 25% cover 65%}}
-@keyframes grow2{from{transform:scaleY(0)}}
-.tl li{position:relative;padding-bottom:28px}
-.tl li:last-child{padding-bottom:0}
-.tl li::before{content:"";position:absolute;left:-32px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--acc);box-shadow:0 0 0 5px rgba(166,215,91,.1)}
-.tl b{display:block;margin-top:12px;color:var(--ink);font:600 18px/1.3 Sora,system-ui,sans-serif;letter-spacing:-.01em}
-.org{display:block;margin-top:3px;font-size:15px;color:var(--mute)}
-.tl p{margin-top:8px}
-.tlw+.colh{margin-top:36px}
-@media(max-width:820px){.c2{grid-template-columns:minmax(0,1fr)}}
+.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-areas:"a c" "d c";gap:6px clamp(20px,3vw,44px);align-items:center;padding:clamp(20px,3vw,36px);margin-bottom:24px}
+.dm-a{grid-area:a;align-self:end}
+.dm-c{grid-area:c}
+.dm-d{grid-area:d;align-self:start}
+.demo h3{margin-top:14px;font-size:clamp(24px,2.5vw,30px);font-weight:700}
+.demo p{margin-top:12px}
+.dm-l{display:flex;justify-content:space-between;gap:12px;margin-top:12px;color:var(--ink);font-weight:600}
+.dm-l output{color:var(--acc);font-variant-numeric:tabular-nums}
+.demo input{display:block;width:100%;height:44px;margin:0;accent-color:var(--acc);cursor:pointer}
+.demo .dm-o{margin-top:4px;padding:12px 16px;border-radius:14px;background:var(--s2);border:1px solid var(--line);color:var(--ink);font-weight:500}
+.demo .btn{margin-top:18px}
+.dm-b{height:230px;display:flex;align-items:flex-end;gap:8px;padding:16px 16px 0;border-radius:16px;background:#0a0e0c;border:1px solid var(--line)}
+.dm-b i{flex:1 1 0;border-radius:6px 6px 0 0;transition:height .25s}
+.dm-x{display:flex;justify-content:space-between;gap:8px;margin-top:10px;font-size:14px;color:var(--mute)}
+.more{margin-top:24px}.more>summary{list-style:none;width:max-content;max-width:100%}.more>summary::-webkit-details-marker{display:none}.more[open]>summary{margin-bottom:24px}
+.pgc{margin:0 0 16px;color:var(--acc);font-weight:600}
+.pgc:empty{display:none}
+.pg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.gc{display:flex;flex-direction:column;gap:10px;height:100%;padding:22px}
+.gc .ico{margin-bottom:6px}
+.gc .tag{align-self:flex-start}
+.gc h3{font-size:19px}
+.gc p{flex-grow:1;font-size:16px}
+.gc-b{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
+.gc .btn{min-height:44px;padding:0 18px}
+.gc-s{display:flex;gap:2px}
+.gc-s .st{width:20px;height:20px}
+.gc.won{border-color:rgba(166,215,91,.45)}
+.pgn{margin-top:22px;font-size:14px;color:var(--mute)}
+@media(max-width:1100px){.pg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:820px){.pg{grid-template-columns:repeat(2,minmax(0,1fr))}.demo{grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "c" "d";gap:16px}.dm-b{height:190px}}
+@media(max-width:520px){.pg{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band an" id="path">
+<section class="band an" id="games">
 <div class="wrap">
-<div class="head rise"><div><h2>Experience and education</h2><span class="rule"></span></div><p>Research in the Philippines and Thailand since 2020, from field trials to lab instruments.</p></div>
-<div class="c2">
-<div class="rise"><div class="card col">
-<h3 class="colh"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="ln L" x="4" y="10" width="24" height="17" rx="4"/><path class="ln L" d="M11 10V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3M4 17h24"/></svg>Research experience</h3>
-<div class="tlw"><span class="bar" aria-hidden="true"></span><ol class="tl">
-<li><span class="tag">2024–2026</span><b>Graduate researcher</b><span class="org">Asian Institute of Technology, Thailand</span><p>Built and validated a portable spectroscopy device for avocado oil, with its software and data models.</p></li>
-<li><span class="tag">Feb–May 2026</span><b>Research support, food 3D printing project</b><span class="org">NSTDA – MTEC, Thailand</span><p>Set up and ran the food printer, prepared samples and analyzed the data.</p></li>
-<li><span class="tag">2020–2023</span><b>Science research assistant</b><span class="org">Visayas State University, Philippines</span><p>Field and lab work on jackfruit quality with Tottori University, Japan.</p></li>
-</ol></div>
-</div></div>
-<div class="rise"><div class="card col">
-<h3 class="colh"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln L" d="M2 12 16 5l14 7-14 7z"/><path class="ln L" d="M8 15v7c5 4 11 4 16 0v-7M28 13v8"/></svg>Education</h3>
-<div class="tlw"><span class="bar" aria-hidden="true"></span><ol class="tl">
-<li><span class="tag">2023–2026</span><b>M.Sc. Food Engineering and Bioprocess Technology</b><span class="org">Asian Institute of Technology, Thailand</span><p>Thesis on a low-cost portable device for checking avocado oil.</p></li>
-<li><span class="tag">2014–2019</span><b>B.Sc. Agricultural and Biosystems Engineering</b><span class="org">Visayas State University, Philippines</span><p>Thesis on a solar-powered automated vertical farm for lettuce.</p></li>
-</ol></div>
-<h3 class="colh"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln L" d="M8 4h12l6 6v18H8z"/><path class="ln L" d="M20 4v6h6M12 17h10M12 22h7"/></svg>Writing</h3>
-<div class="tlw"><span class="bar" aria-hidden="true"></span><ol class="tl">
-<li><span class="tag">In preparation</span><b>Review article on food origin traceability</b><span class="org">Journal manuscript</span></li>
-</ol></div>
-</div></div>
+<div class="head rise"><div><h2>Science playground</h2><span class="rule"></span></div><p>Twelve short games that show how my work really works. No science background needed, and each takes a minute or two.</p></div>
+<div class="rise"><article class="card demo">
+<div class="dm-a">
+<span class="tag">Try it right here</span>
+<h3>How does light catch fake oil?</h3>
+<p>Drag the slider to pour cheap oil into pure avocado oil. The colors of light that pass through change, and that change is what my sensor reads.</p>
 </div>
+<div class="dm-c">
+<div class="dm-b" id="demo-bars" role="img" aria-label="Bars showing how much light of each color passes through the oil"><i style="background:#8b5cf6"></i><i style="background:#3b82f6"></i><i style="background:#06b6d4"></i><i style="background:#22c55e"></i><i style="background:#a3e635"></i><i style="background:#eab308"></i><i style="background:#ef4444"></i><i style="background:#f97316"></i><i style="background:#7d8a80"></i><i style="background:#5d6a60"></i></div>
+<div class="dm-x"><span>Violet light</span><span>Red light</span><span>Near-infrared</span></div>
 </div>
-</section>
-
-<style>
-#skills{padding-top:0}
-.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.sg{padding:24px}
-.sic{display:grid;place-items:center;width:52px;height:52px;margin-bottom:16px;border-radius:14px;background:var(--s2);border:1px solid var(--line)}
-.sic svg{width:30px;height:30px;overflow:visible}
-.sg .chips{margin-top:16px}
-.bub{animation:bub 2.2s ease-in infinite;animation-delay:var(--d,0s)}
-@keyframes bub{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-12px);opacity:0}}
-.blink{animation:beam 1.2s steps(2) infinite;animation-delay:var(--d,0s)}
-.bars2{transform-box:fill-box;transform-origin:50% 100%;animation:eq 1s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
-.talk{transform-box:fill-box;transform-origin:center;animation:tip 1.8s ease-in-out infinite;animation-delay:var(--d,0s)}
-@media(max-width:1000px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.sk{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band an" id="skills">
-<div class="wrap">
-<div class="head rise"><div><h2>Skills</h2><span class="rule"></span></div></div>
-<div class="sk">
-<div class="rise"><div class="card sg tilt"><span class="sic"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln L" d="M12 3v9L5 25a3 3 0 0 0 3 4h16a3 3 0 0 0 3-4l-7-13V3M10 3h12"/><circle class="bub" cx="14" cy="24" r="1.8" fill="#a6d75b"/><circle class="bub" style="--d:-.8s" cx="19" cy="22" r="1.4" fill="#a6d75b"/><circle class="bub" style="--d:-1.5s" cx="16" cy="26" r="1.2" fill="#a6d75b"/></svg></span><h3>Food and laboratory</h3><ul class="chips"><li>Food quality and adulteration testing</li><li>Sample preparation</li><li>UV–Vis spectrophotometry</li><li>Color measurement (CIELAB)</li><li>Food 3D printing</li></ul></div></div>
-<div class="rise"><div class="card sg tilt"><span class="sic"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="ln L" x="8" y="8" width="16" height="16" rx="3"/><path class="ln D" d="M12 3v5M20 3v5M12 24v5M20 24v5M3 12h5M3 20h5M24 12h5M24 20h5"/><circle class="blink" cx="16" cy="16" r="3" fill="#e9c75a"/></svg></span><h3>Instruments and electronics</h3><ul class="chips"><li>Portable VIS–NIR spectroscopy</li><li>LiDAR and camera imaging</li><li>Arduino, ESP32 and Raspberry Pi</li><li>Sensor setup and troubleshooting</li></ul></div></div>
-<div class="rise"><div class="card sg tilt"><span class="sic"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln D" d="M4 28h24"/><rect class="bars2" x="7" y="14" width="4" height="13" rx="1.5" fill="#3b82f6"/><rect class="bars2" style="--d:-.4s" x="14" y="8" width="4" height="19" rx="1.5" fill="#22c55e"/><rect class="bars2" style="--d:-.8s" x="21" y="11" width="4" height="16" rx="1.5" fill="#eab308"/></svg></span><h3>Data and code</h3><ul class="chips"><li>Python: NumPy, pandas, scikit-learn, Matplotlib</li><li>Machine learning for sensor data</li><li>Data logging and visualization</li><li>Planning trials and experiments</li></ul></div></div>
-<div class="rise"><div class="card sg tilt"><span class="sic"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="ln L" d="M4 7h16v11H11l-5 4v-4H4z"/><path class="ln W" d="M22 13h6v10h-2v4l-4-4h-6v-2"/><circle class="talk" cx="9" cy="12.5" r="1.3" fill="#a6d75b"/><circle class="talk" style="--d:-.3s" cx="12.5" cy="12.5" r="1.3" fill="#a6d75b"/><circle class="talk" style="--d:-.6s" cx="16" cy="12.5" r="1.3" fill="#a6d75b"/></svg></span><h3>Working with people</h3><ul class="chips"><li>Presenting and demonstrating</li><li>International teamwork with Japan and Malaysia</li><li>Technical writing</li></ul></div></div>
+<div class="dm-d">
+<label class="dm-l" for="demo-mix"><span>Cheap oil added</span><output id="demo-v" for="demo-mix">20%</output></label>
+<input id="demo-mix" type="range" min="0" max="50" step="1" value="20">
+<p class="dm-o" id="demo-out" role="status">Sensor says: mixed oil. About 20% is not avocado oil.</p>
+<button class="btn pri" type="button" data-game="oil">Play the full game<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </div>
+</article></div>
+<details class="more"><summary class="btn">Show all twelve games</summary>
+<p class="pgc" id="pg-count" role="status"></p>
+<div class="pg">
+<div class="rise"><article class="card gc tilt" data-id="oil"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v8l-5 9a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-9V3M7 3h10M7 16h10"/></g></svg><span class="tag">Spectroscopy</span><h3>Spot the fake oil</h3><p>Shine light through five oil samples, read each light fingerprint and catch the one mixed with cheap oil.</p><div class="gc-b"><button class="btn" type="button" data-game="oil" aria-label="Play Spot the fake oil">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
+<div class="rise"><article class="card gc tilt" data-id="ml"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="7" r="2"/><circle cx="9" cy="16" r="2"/><circle cx="17" cy="6" r="2"/><circle cx="18" cy="15" r="2"/><path d="M3 21 21 3"/></g></svg><span class="tag">Machine learning</span><h3>Train the machine</h3><p>Draw the line between pure and mixed samples, then watch the computer learn its own and test you both.</p><div class="gc-b"><button class="btn" type="button" data-game="ml" aria-label="Play Train the machine">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
+<div class="rise"><article class="card gc tilt" data-id="vision"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></g></svg><span class="tag">Computer vision</span><h3>Ripe or not?</h3><p>See jackfruit the way a camera does, as numbers, and build the rule that sorts ripe from unripe, even in shade.</p><div class="gc-b"><button class="btn" type="button" data-game="vision" aria-label="Play Ripe or not?">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
+<div class="rise"><article class="card gc tilt" data-id="boil"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v10.5a4 4 0 1 1-4 0V3a2 2 0 0 1 4 0zM10 9v7"/><path d="M17 5h4M17 9h3M17 13h4"/></g></svg><span class="tag">Thermodynamics</span><h3>Boil it cooler</h3><p>Pump air out of a chamber and watch water boil far below 100 °C, the trick behind gentle food drying.</p><div class="gc-b"><button class="btn" type="button" data-game="boil" aria-label="Play Boil it cooler">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
+<div class="rise"><article class="card gc tilt" data-id="stats"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M6 21v-6M10 21V9M14 21V5M18 21v-9"/></g></svg><span class="tag">Statistics</span><h3>Lucky sample?</h3><p>Test bottles from a batch of 400 and decide when the average can be trusted. Fewer tests, more stars.</p><div class="gc-b"><button class="btn" type="button" data-game="stats" aria-label="Play Lucky sample?">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
+<div class="rise"><article class="card gc tilt" data-id="print"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v5H7zM10 8h4l-1 4h-2zM6 16h12M8 19h8M4 22h16"/></g></svg><span class="tag">Food 3D printing</span><h3>Print the snack</h3><p>Steer the speed and the push while the printer runs to lay six neat layers. The paste changes twice.</p><div class="gc-b"><button class="btn" type="button" data-game="print" aria-label="Play Print the snack">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
+<div class="rise"><article class="card gc tilt" data-id="farm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-8 4-13 8-13s8 5 8 13zM12 7V3M9 20c0-5 1-8 3-10M15 20c0-5-1-8-3-10"/></g></svg><span class="tag">IoT and sensors</span><h3>Smart farm</h3><p>Grow lettuce to harvest in three days on solar power, by hand or with sensor rules that run the farm for you.</p><div class="gc-b"><button class="btn" type="button" data-game="farm" aria-label="Play Smart farm">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
+<div class="rise"><article class="card gc tilt" data-id="light"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="5.5"/><circle cx="15" cy="9" r="5.5"/><circle cx="12" cy="15" r="5.5"/></g></svg><span class="tag">Science for everyone</span><h3>Mix the light</h3><p>Blend red, green and blue lamps to match five target colors, and learn why screens only need three.</p><div class="gc-b"><button class="btn" type="button" data-game="light" aria-label="Play Mix the light">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
+<div class="rise"><article class="card gc tilt" data-id="heat"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="16" rx="2"/><path d="M2 9c2-1 2 1 4 0M2 15c2-1 2 1 4 0M18 9c2-1 2 1 4 0M18 15c2-1 2 1 4 0"/><circle cx="12" cy="12" r="2"/></g></svg><span class="tag">Heat transfer</span><h3>Cook it through</h3><p>Watch heat creep into a can of food. Make the center safe before the outside overcooks.</p><div class="gc-b"><button class="btn" type="button" data-game="heat" aria-label="Play Cook it through">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
+<div class="rise"><article class="card gc tilt" data-id="coffee"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M5 6c3 9 8 12 15 12.5"/></g></svg><span class="tag">Differential equations</span><h3>Cool the coffee</h3><p>Guess how a hot drink cools, then see one simple rule of change draw the real curve.</p><div class="gc-b"><button class="btn" type="button" data-game="coffee" aria-label="Play Cool the coffee">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
+<div class="rise"><article class="card gc tilt" data-id="gears"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="12" r="4.5"/><circle cx="8.5" cy="12" r="1"/><circle cx="18" cy="8" r="3"/><path d="M8.5 5.5V7M8.5 17v1.5M2 12h2M13 12h2M18 3.5V5M18 11v1.5"/></g></svg><span class="tag">Mechanical engineering</span><h3>Gear up</h3><p>Pick gear sizes so one motor can whip cream fast and knead heavy dough slowly.</p><div class="gc-b"><button class="btn" type="button" data-game="gears" aria-label="Play Gear up">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
+<div class="rise"><article class="card gc tilt" data-id="dry"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#a6d75b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15c2-2 0-4 2-6M12 15c2-2 0-4 2-6M17 15c2-2 0-4 2-6"/></g></svg><span class="tag">Food processing</span><h3>Dry the mango</h3><p>Run a hot-air dryer: set heat, air and time so every slice comes out perfectly dried, not wet or burnt.</p><div class="gc-b"><button class="btn" type="button" data-game="dry" aria-label="Play Dry the mango">Play<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="gc-s" role="img" aria-label="Not played yet"></span></div></article></div>
+</div>
+</details>
+<p class="pgn">The games use simplified models made for learning, not my measured data.</p>
 </div>
 </section>
 
@@ -670,7 +673,7 @@ a{color:inherit}
 <section class="band ct an" id="contact">
 <div class="wrap">
 <h2 class="big rise">Get in touch<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="#a6d75b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></h2>
-<p class="lead">I’m finishing my M.Sc. and open to food R&amp;D, analytical instrument and data roles in Thailand, Europe and the Philippines. References from my professors are available on request.</p>
+<p class="lead">I’ve just completed my M.Sc. and I’m open to food R&amp;D, analytical instrument and data roles in Thailand, Europe and the Philippines. References from my professors are available on request.</p>
 <div class="cbox"><div class="cin">
 <div class="crow"><div><p class="lbl">Email me</p><a class="mail" href="mailto:dante.c.dagandanan@gmail.com">dante.c.dagandanan@gmail.com</a></div><button class="btn pri" id="copy" type="button">Copy email</button></div>
 <span id="cmsg" role="status" aria-live="polite"></span>

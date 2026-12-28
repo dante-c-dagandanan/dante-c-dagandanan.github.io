@@ -3,6 +3,9 @@ html.lab-open{overflow:hidden}
 html.lab-open .an,html.lab-open .an *{animation-play-state:paused!important}
 .lab{width:min(1100px,calc(100vw - 24px));height:min(940px,calc(100vh - 24px));height:min(940px,calc(100dvh - 24px));max-width:none;max-height:none;padding:0;border:1px solid #2c382f;border-radius:22px;background:#0f1411;color:#c7d0c3;overflow:hidden;font:16px/1.55 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .lab::backdrop{background:rgba(4,7,5,.82);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+@media (prefers-reduced-motion:no-preference){.lab{opacity:0;transform:scale(.97);transition:opacity .2s cubic-bezier(0.23,1,0.32,1),transform .2s cubic-bezier(0.23,1,0.32,1),overlay .2s allow-discrete,display .2s allow-discrete}
+.lab[open]{opacity:1;transform:none;transition-duration:.25s}
+@starting-style{.lab[open]{opacity:0;transform:scale(.97)}}}
 .lab [hidden]{display:none!important}
 .lab-in{height:100%;overflow-y:auto;overscroll-behavior:contain;padding:0 clamp(14px,2.6vw,30px) clamp(18px,2.6vw,30px)}
 .lab-in>*+*{margin-top:16px}
@@ -50,8 +53,9 @@ html.lab-open .an,html.lab-open .an *{animation-play-state:paused!important}
 .g-ctl input:disabled{opacity:.4;cursor:not-allowed}
 .g-ctl small{grid-column:1/-1;display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:400;color:#9aa596}
 .g-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
-.g-btn{min-height:46px;padding:0 18px;border-radius:12px;border:1px solid #3a473e;background:#1a221d;color:#eef3ea;font:600 16px/1 "DM Sans",system-ui,sans-serif;cursor:pointer;transition:background .2s,transform .2s}
-.g-btn:hover:not(:disabled){background:#232d26;transform:translateY(-1px)}
+.g-btn{min-height:46px;padding:0 18px;border-radius:12px;border:1px solid #3a473e;background:#1a221d;color:#eef3ea;font:600 16px/1 "DM Sans",system-ui,sans-serif;cursor:pointer;transition:background-color .15s ease,transform .16s cubic-bezier(0.23,1,0.32,1)}
+.g-btn:active:not(:disabled),.g-chips button:active,.lab-x:active{transform:scale(.97)}
+.g-btn:hover:not(:disabled){background:#232d26}
 .g-btn.pri{background:#a6d75b;border-color:#a6d75b;color:#0d110f}
 .g-btn.pri:hover:not(:disabled){background:#b9e46e}
 .g-btn:disabled{opacity:.45;cursor:not-allowed}
